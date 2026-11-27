@@ -529,6 +529,81 @@
       ],
       "itemName": "Rohes Kupfererz"
     },
+    "Pilzholz": {
+      "type": "farmzone",
+      "seasonal": true,
+      "levels": [
+        {
+          "level": "I",
+          "required": 50,
+          "rewards": []
+        },
+        {
+          "level": "II",
+          "required": 100,
+          "rewards": []
+        },
+        {
+          "level": "III",
+          "required": 250,
+          "rewards": [
+            "Angel Bauplan [Fischreuse]: Pilzholz Fischreuse [Bauplan]"
+          ]
+        },
+        {
+          "level": "IV",
+          "required": 1000,
+          "rewards": [
+            "Modultasche [Bauplan #3]"
+          ]
+        },
+        {
+          "level": "V",
+          "required": 2500,
+          "rewards": [
+            "Dunkeleichenwald [Lizenz]"
+          ]
+        },
+        {
+          "level": "VI",
+          "required": 5000,
+          "rewards": [
+            "Holzhacker [Bauplan #5]"
+          ]
+        },
+        {
+          "level": "VII",
+          "required": 10000,
+          "rewards": []
+        },
+        {
+          "level": "VIII",
+          "required": 25000,
+          "rewards": [
+            "Angel Bauplan [Komponente]: Myzel-Rute [Bauplan]",
+            "Angel Bauplan [Komponente]: Myzel-Schnur [Bauplan]",
+            "Angel Bauplan [Komponente]: Myzel-Rolle [Bauplan]",
+            "Angel Bauplan [Komponente]: Myzel-Haken [Bauplan]",
+            "Angel Bauplan [Komponente]: Myzel-Köder [Bauplan]",
+            "Angel Bauplan [Komponente]: Myzel-Pose [Bauplan]",
+            "Angel Bauplan [Komponente]: Myzel-Gewicht [Bauplan]",
+            "Angel Bauplan [Komponente]: Myzel-Spinner [Bauplan]"
+          ]
+        },
+        {
+          "level": "IX",
+          "required": 50000,
+          "rewards": []
+        },
+        {
+          "level": "X",
+          "required": 100000,
+          "rewards": [
+            "Schaltet die Maschine Pilz-Säge zum Kauf frei"
+          ]
+        }
+      ]
+    },
     "Smaragdsee": {
       "type": "angeln",
       "seasonal": false,
