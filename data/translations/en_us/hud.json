@@ -328,5 +328,17 @@
   "hud.ccextras.powerCrystal.upgradeMax": "Upgradable to Lv %s (max)",
   "hud.ccextras.powerCrystal.levels": "+%s levels",
   "hud.ccextras.powerCrystal.leftover": "then %s / %s XP (%s %%)",
-  "hud.ccextras.powerCrystal.unknownLevel": "Level unknown"
+  "hud.ccextras.powerCrystal.unknownLevel": "Level unknown",
+  "hud.ccextras.editor.world.all": "All",
+  "hud.ccextras.editor.world.stadt": "City",
+  "hud.ccextras.editor.world.fabrik": "Factory",
+  "hud.ccextras.editor.world.farmwelt": "Farmzone",
+  "hud.ccextras.editor.world.aincraft": "Aincraft",
+  "hud.ccextras.editor.world.view.all": "Show and edit all overlays. The number counts the overlays in this view, the dot marks your current world.",
+  "hud.ccextras.editor.world.view.desc": "Only show and edit the overlays of this world. The number counts the overlays in this view, the dot marks your current world.",
+  "hud.ccextras.editor.world.strip": "Worlds of this overlay",
+  "hud.ccextras.editor.world.strip.desc": "Checked = the overlay is shown in this world. In the lobby and other worlds it always stays visible.",
+  "hud.ccextras.editor.world.own": "Own positions for %s",
+  "hud.ccextras.editor.world.own.shared": "Shared positions (for all worlds without their own)",
+  "hud.ccextras.editor.world.own.desc": "On: the overlays of this world get their own positions and sizes, starting from the ones shown now. Off: the world uses the shared positions again and its own ones are discarded."
 }

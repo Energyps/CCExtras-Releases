@@ -328,5 +328,17 @@
   "hud.ccextras.powerCrystal.upgradeMax": "Upgradebar bis Lv %s (Max)",
   "hud.ccextras.powerCrystal.levels": "+%s Level",
   "hud.ccextras.powerCrystal.leftover": "danach %s / %s XP (%s %%)",
-  "hud.ccextras.powerCrystal.unknownLevel": "Level unbekannt"
+  "hud.ccextras.powerCrystal.unknownLevel": "Level unbekannt",
+  "hud.ccextras.editor.world.all": "Alle",
+  "hud.ccextras.editor.world.stadt": "Stadt",
+  "hud.ccextras.editor.world.fabrik": "Fabrik",
+  "hud.ccextras.editor.world.farmwelt": "Farmzone",
+  "hud.ccextras.editor.world.aincraft": "Aincraft",
+  "hud.ccextras.editor.world.view.all": "Alle Overlays anzeigen und bearbeiten. Die Zahl zählt die Overlays der Ansicht, der Punkt zeigt deine aktuelle Welt.",
+  "hud.ccextras.editor.world.view.desc": "Nur die Overlays dieser Welt anzeigen und bearbeiten. Die Zahl zählt die Overlays der Ansicht, der Punkt zeigt deine aktuelle Welt.",
+  "hud.ccextras.editor.world.strip": "Welten dieses Overlays",
+  "hud.ccextras.editor.world.strip.desc": "Haken = das Overlay wird in dieser Welt angezeigt. In der Lobby und anderen Welten bleibt es immer sichtbar.",
+  "hud.ccextras.editor.world.own": "Eigene Positionen für %s",
+  "hud.ccextras.editor.world.own.shared": "Gemeinsame Positionen (für alle Welten ohne eigene)",
+  "hud.ccextras.editor.world.own.desc": "An: Die Overlays dieser Welt haben eigene Positionen und Größen, sie starten mit den gerade angezeigten. Aus: Die Welt nutzt wieder die gemeinsamen Positionen, die eigenen werden verworfen."
 }

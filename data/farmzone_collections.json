@@ -149,6 +149,80 @@
         }
       ]
     },
+    "Dunkeleichenholz": {
+      "type": "farmzone",
+      "seasonal": true,
+      "levels": [
+        {
+          "level": "I",
+          "required": 50,
+          "rewards": []
+        },
+        {
+          "level": "II",
+          "required": 100,
+          "rewards": []
+        },
+        {
+          "level": "III",
+          "required": 250,
+          "rewards": [
+            "Angel Bauplan [Fischreuse]: Dunkeleichenholz Fischreuse [Bauplan]"
+          ]
+        },
+        {
+          "level": "IV",
+          "required": 1000,
+          "rewards": []
+        },
+        {
+          "level": "V",
+          "required": 2500,
+          "rewards": [
+            "Goldmine [Lizenz]"
+          ]
+        },
+        {
+          "level": "VI",
+          "required": 5000,
+          "rewards": [
+            "Holzhacker [Bauplan #6]"
+          ]
+        },
+        {
+          "level": "VII",
+          "required": 10000,
+          "rewards": []
+        },
+        {
+          "level": "VIII",
+          "required": 25000,
+          "rewards": [
+            "Angel Bauplan [Komponente]: Schattenrinde-Rute [Bauplan]",
+            "Angel Bauplan [Komponente]: Schattenrinde-Schnur [Bauplan]",
+            "Angel Bauplan [Komponente]: Schattenrinde-Rolle [Bauplan]",
+            "Angel Bauplan [Komponente]: Schattenrinde-Haken [Bauplan]",
+            "Angel Bauplan [Komponente]: Schattenrinde-Köder [Bauplan]",
+            "Angel Bauplan [Komponente]: Schattenrinde-Pose [Bauplan]",
+            "Angel Bauplan [Komponente]: Schattenrinde-Gewicht [Bauplan]",
+            "Angel Bauplan [Komponente]: Schattenrinde-Spinner [Bauplan]"
+          ]
+        },
+        {
+          "level": "IX",
+          "required": 50000,
+          "rewards": []
+        },
+        {
+          "level": "X",
+          "required": 100000,
+          "rewards": [
+            "Schaltet die Maschine Schwarzeichen-Säge zum Kauf frei"
+          ]
+        }
+      ],
+      "itemName": "Dunkles Eichenholz"
+    },
     "Eichenholz": {
       "type": "farmzone",
       "seasonal": true,
