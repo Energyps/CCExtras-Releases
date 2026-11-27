@@ -6,5 +6,16 @@
   "config.ccextras.furnace.material.raw_copper": "Raw Copper",
   "config.ccextras.furnace.material.raw_iron": "Raw Iron",
   "config.ccextras.furnace.material.raw_gold": "Raw Gold",
-  "config.ccextras.furnace.material.raw_netherite": "Ancient Debris"
+  "config.ccextras.furnace.material.raw_netherite": "Ancient Debris",
+  "blacksmith.ccextras.upgrade.furnace": "Furnace",
+  "blacksmith.ccextras.upgrade.anvil": "Anvil",
+  "blacksmith.ccextras.upgrade.filter.both": "Both",
+  "blacksmith.ccextras.upgrade.filter.coins": "Coins",
+  "blacksmith.ccextras.upgrade.filter.souls": "Souls",
+  "blacksmith.ccextras.upgrade.method.coins": "Coins + Cactus",
+  "blacksmith.ccextras.upgrade.method.souls": "Souls + Material",
+  "blacksmith.ccextras.upgrade.cactus": "Cactus",
+  "blacksmith.ccextras.upgrade.souls": "Souls",
+  "blacksmith.ccextras.upgrade.measured": "measured",
+  "blacksmith.ccextras.upgrade.current": "current"
 }

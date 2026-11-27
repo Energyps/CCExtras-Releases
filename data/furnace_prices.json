@@ -4,848 +4,848 @@
     "material": "config.ccextras.aincraft.floor1.material1",
     "amount": 113,
     "souls": "11",
-    "coins": 4,
-    "cactus": "100 K"
+    "coins": 2394,
+    "cactus": "100,000dd"
   },
   {
     "level": 2,
     "material": "config.ccextras.aincraft.floor1.material1",
     "amount": 113,
     "souls": "46",
-    "coins": 4,
-    "cactus": "100 M"
+    "coins": 2556,
+    "cactus": "100,000de"
   },
   {
     "level": 3,
     "material": "config.ccextras.aincraft.floor1.material3",
     "amount": 22,
     "souls": "196",
-    "coins": 4,
-    "cactus": "100 B"
+    "coins": 2728,
+    "cactus": "100,000df"
   },
   {
     "level": 4,
     "material": "config.ccextras.aincraft.floor1.material5",
     "amount": 1,
     "souls": "825",
-    "coins": 4,
-    "cactus": "100 T"
+    "coins": 2912,
+    "cactus": "100,000dg"
   },
   {
     "level": 5,
     "material": "config.ccextras.aincraft.floor1.material5",
     "amount": 1,
-    "souls": "3.481 K",
-    "coins": 6,
-    "cactus": "100 aa"
+    "souls": "3,481k",
+    "coins": 3108,
+    "cactus": "100,000dh"
   },
   {
     "level": 6,
-    "material": "config.ccextras.aincraft.floor1.material1",
-    "amount": 114,
-    "souls": "14.678 K",
-    "coins": 7,
-    "cactus": "100 ab"
+    "material": "config.ccextras.aincraft.floor1.material5",
+    "amount": 1,
+    "souls": "14,678k",
+    "coins": 3317,
+    "cactus": "100,000di"
   },
   {
     "level": 7,
-    "material": "config.ccextras.aincraft.floor2.material5",
-    "amount": 1,
-    "souls": "61.897 K",
-    "coins": 10,
-    "cactus": "100 ac"
+    "material": "config.ccextras.aincraft.floor1.material1",
+    "amount": 115,
+    "souls": "61,897k",
+    "coins": 3541,
+    "cactus": "100,000dj"
   },
   {
     "level": 8,
-    "material": "config.ccextras.aincraft.floor1.material1",
-    "amount": 114,
-    "souls": "261.016 K",
-    "coins": 14,
-    "cactus": "100 ad"
+    "material": "config.ccextras.aincraft.floor2.material5",
+    "amount": 1,
+    "souls": "261,016k",
+    "coins": 3779,
+    "cactus": "100,000dk"
   },
   {
     "level": 9,
-    "material": "config.ccextras.aincraft.floor1.material3",
-    "amount": 23,
-    "souls": "1.101 M",
-    "coins": 20,
-    "cactus": "100 ae"
+    "material": "config.ccextras.aincraft.floor1.material1",
+    "amount": 115,
+    "souls": "1,100m",
+    "coins": 4034,
+    "cactus": "100,000dl"
   },
   {
     "level": 10,
-    "material": "config.ccextras.aincraft.floor1.material1",
-    "amount": 115,
-    "souls": "4.642 M",
-    "coins": 26,
-    "cactus": "100 af"
+    "material": "config.ccextras.aincraft.floor1.material3",
+    "amount": 23,
+    "souls": "4,641m",
+    "coins": 4306,
+    "cactus": "100,000dm"
   },
   {
     "level": 11,
-    "material": "config.ccextras.aincraft.floor1.material4",
-    "amount": 5,
-    "souls": "19.573 M",
-    "coins": 35,
-    "cactus": "100 ag"
+    "material": "config.ccextras.aincraft.floor1.material1",
+    "amount": 115,
+    "souls": "19,573m",
+    "coins": 4596,
+    "cactus": "100,000dn"
   },
   {
     "level": 12,
-    "material": "config.ccextras.aincraft.floor3.material1",
-    "amount": 115,
-    "souls": "82.540 M",
-    "coins": 45,
-    "cactus": "100 ah"
+    "material": "config.ccextras.aincraft.floor1.material4",
+    "amount": 5,
+    "souls": "82,540m",
+    "coins": 4906,
+    "cactus": "100,000do"
   },
   {
     "level": 13,
-    "material": "Spinnfaden",
-    "amount": 19,
-    "souls": "348.070 M",
-    "coins": 58,
-    "cactus": "100 ai"
+    "material": "config.ccextras.aincraft.floor3.material1",
+    "amount": 120,
+    "souls": "348,070m",
+    "coins": 5237,
+    "cactus": "100,000dp"
   },
   {
     "level": 14,
     "material": "config.ccextras.aincraft.floor2.material1",
-    "amount": 118,
-    "souls": "1.468 B",
-    "coins": 73,
-    "cactus": "100 aj"
+    "amount": 120,
+    "souls": "1,467b",
+    "coins": 5589,
+    "cactus": "100,000dq"
   },
   {
     "level": 15,
-    "material": "config.ccextras.aincraft.floor4.material1",
-    "amount": 118,
-    "souls": "6.190 B",
-    "coins": 90,
-    "cactus": "100 ak"
+    "material": "config.ccextras.farmzone.material.oak_wood",
+    "amount": 1002,
+    "souls": "6,189b",
+    "coins": 5966,
+    "cactus": "100,000dr"
   },
   {
     "level": 16,
-    "material": "Spinnfaden",
-    "amount": 19,
-    "souls": "26.102 B",
-    "coins": 110,
-    "cactus": "100 al"
+    "material": "config.ccextras.aincraft.floor1.material4",
+    "amount": 6,
+    "souls": "26,101b",
+    "coins": 6368,
+    "cactus": "100,000ds"
   },
   {
     "level": 17,
-    "material": "config.ccextras.aincraft.floor5.material5",
-    "amount": 1,
-    "souls": "110.069 B",
-    "coins": 132,
-    "cactus": "100 am"
+    "material": "config.ccextras.anvil.material.spider_silk",
+    "amount": 368,
+    "souls": "110,069b",
+    "coins": 6797,
+    "cactus": "100,000dt"
   },
   {
     "level": 18,
     "material": "Kohle",
     "amount": 507,
     "souls": "464.159 B",
-    "coins": 158,
-    "cactus": "100 an"
+    "coins": 7255,
+    "cactus": "100,000du"
   },
   {
     "level": 19,
     "material": "config.ccextras.aincraft.floor1.material4",
     "amount": 6,
     "souls": "1.957 T",
-    "coins": 187,
-    "cactus": "100 ao"
+    "coins": 7744,
+    "cactus": "100,000dv"
   },
   {
     "level": 20,
     "material": "config.ccextras.aincraft.floor4.material4",
     "amount": 6,
     "souls": "8.254 T",
-    "coins": 219,
-    "cactus": "100 ap"
+    "coins": 8266,
+    "cactus": "100,000dw"
   },
   {
     "level": 21,
     "material": "Kohle",
     "amount": 513,
     "souls": "34.807 T",
-    "coins": 255,
-    "cactus": "100 aq"
+    "coins": 8823,
+    "cactus": "100,000dx"
   },
   {
     "level": 22,
     "material": "config.ccextras.aincraft.floor2.material3",
     "amount": 25,
     "souls": "146.780 T",
-    "coins": 295,
-    "cactus": "100 ar"
+    "coins": 9418,
+    "cactus": "100,000dy"
   },
   {
     "level": 23,
     "material": "config.ccextras.aincraft.floor4.material3",
     "amount": 25,
     "souls": "618.966 T",
-    "coins": 339,
-    "cactus": "100 as"
+    "coins": 10053,
+    "cactus": "100,000dz"
   },
   {
     "level": 24,
     "material": "config.ccextras.aincraft.floor5.material4",
     "amount": 6,
     "souls": "2.610 aa",
-    "coins": 387,
-    "cactus": "100 at"
+    "coins": 10730,
+    "cactus": "100,000ea"
   },
   {
     "level": 25,
     "material": "Spinnfaden",
     "amount": 24,
     "souls": "11.007 aa",
-    "coins": 439,
-    "cactus": "100 au"
+    "coins": 11453,
+    "cactus": "100,000eb"
   },
   {
     "level": 26,
     "material": "config.ccextras.aincraft.floor6.material2",
     "amount": 66,
     "souls": "46.416 aa",
-    "coins": 495,
-    "cactus": "100 av"
+    "coins": 12225,
+    "cactus": "100,000ec"
   },
   {
     "level": 27,
     "material": "config.ccextras.aincraft.floor3.material2",
     "amount": 66,
     "souls": "195.734 aa",
-    "coins": 557,
-    "cactus": "100 aw"
+    "coins": 13049,
+    "cactus": "100,000ed"
   },
   {
     "level": 28,
     "material": "config.ccextras.aincraft.floor5.material3",
     "amount": 26,
     "souls": "825.404 aa",
-    "coins": 623,
-    "cactus": "100 ax"
+    "coins": 13928,
+    "cactus": "100,000ee"
   },
   {
     "level": 29,
     "material": "Kohle",
     "amount": 531,
     "souls": "3.481 ab",
-    "coins": 695,
-    "cactus": "100 ay"
+    "coins": 14867,
+    "cactus": "100,000ef"
   },
   {
     "level": 30,
     "material": "config.ccextras.aincraft.floor3.material1",
     "amount": 140,
     "souls": "14.678 ab",
-    "coins": 771,
-    "cactus": "100 az"
+    "coins": 15869,
+    "cactus": "100,000eg"
   },
   {
     "level": 31,
     "material": "config.ccextras.aincraft.floor7.material3",
     "amount": 28,
     "souls": "61.897 ab",
-    "coins": 854,
-    "cactus": "100 ba"
+    "coins": 16938,
+    "cactus": "100,000eh"
   },
   {
     "level": 32,
     "material": "config.ccextras.aincraft.floor4.material4",
     "amount": 7,
     "souls": "261.016 ab",
-    "coins": 941,
-    "cactus": "100 bb"
+    "coins": 18080,
+    "cactus": "100,000ei"
   },
   {
     "level": 33,
     "material": "config.ccextras.aincraft.floor4.material5",
     "amount": 1,
     "souls": "1.101 ac",
-    "coins": 1035,
-    "cactus": "100 bc"
+    "coins": 19298,
+    "cactus": "100,000ej"
   },
   {
     "level": 34,
     "material": "Rohes Kupfererz",
     "amount": 544,
     "souls": "4.642 ac",
-    "coins": 1135,
-    "cactus": "100 bd"
+    "coins": 20599,
+    "cactus": "100,000ek"
   },
   {
     "level": 35,
     "material": "config.ccextras.aincraft.floor5.material1",
     "amount": 149,
     "souls": "19.573 ac",
-    "coins": 1241,
-    "cactus": "100 be"
+    "coins": 21987,
+    "cactus": "100,000el"
   },
   {
     "level": 36,
     "material": "config.ccextras.aincraft.floor2.material3",
     "amount": 29,
     "souls": "82.540 ac",
-    "coins": 1353,
-    "cactus": "100 bf"
+    "coins": 23468,
+    "cactus": "100,000em"
   },
   {
     "level": 37,
     "material": "config.ccextras.aincraft.floor7.material2",
     "amount": 15,
     "souls": "348.070 ac",
-    "coins": 1472,
-    "cactus": "100 bg"
+    "coins": 25050,
+    "cactus": "100,000en"
   },
   {
     "level": 38,
     "material": "config.ccextras.aincraft.floor4.material2",
     "amount": 15,
     "souls": "1.468 ad",
-    "coins": 1598,
-    "cactus": "100 bh"
+    "coins": 26738,
+    "cactus": "100,000eo"
   },
   {
     "level": 39,
     "material": "config.ccextras.aincraft.floor2.material3",
     "amount": 6,
     "souls": "6.190 ad",
-    "coins": 1731,
-    "cactus": "100 bi"
+    "coins": 28540,
+    "cactus": "100,000ep"
   },
   {
     "level": 40,
     "material": "config.ccextras.aincraft.floor10.material5",
     "amount": 1,
     "souls": "26.102 ad",
-    "coins": 1871,
-    "cactus": "100 bj"
+    "coins": 30463,
+    "cactus": "100,000eq"
   },
   {
     "level": 41,
     "material": "config.ccextras.aincraft.floor6.material1",
     "amount": 169,
     "souls": "110.069 ad",
-    "coins": 2019,
-    "cactus": "100 bk"
+    "coins": 32516,
+    "cactus": "100,000er"
   },
   {
     "level": 42,
     "material": "config.ccextras.aincraft.floor9.material5",
     "amount": 1,
     "souls": "464.159 ad",
-    "coins": 2174,
-    "cactus": "100 bl"
+    "coins": 34707,
+    "cactus": "100,000es"
   },
   {
     "level": 43,
     "material": "config.ccextras.aincraft.floor4.material4",
     "amount": 8,
     "souls": "1.957 ae",
-    "coins": 2336,
-    "cactus": "100 bm"
+    "coins": 37046,
+    "cactus": "100,000et"
   },
   {
     "level": 44,
     "material": "config.ccextras.aincraft.floor7.material3",
     "amount": 33,
     "souls": "8.254 ae",
-    "coins": 2507,
-    "cactus": "100 bn"
+    "coins": 39543,
+    "cactus": "100,000eu"
   },
   {
     "level": 45,
     "material": "config.ccextras.aincraft.floor8.material4",
     "amount": 9,
     "souls": "34.807 ae",
-    "coins": 2686,
-    "cactus": "100 bo"
+    "coins": 42208,
+    "cactus": "100,000ev"
   },
   {
     "level": 46,
     "material": "config.ccextras.aincraft.floor5.material2",
     "amount": 90,
     "souls": "146.780 ae",
-    "coins": 2873,
-    "cactus": "100 bp"
+    "coins": 45052,
+    "cactus": "100,000ew"
   },
   {
     "level": 47,
     "material": "config.ccextras.aincraft.floor7.material4",
     "amount": 9,
     "souls": "618.966 ae",
-    "coins": 3068,
-    "cactus": "100 bq"
+    "coins": 48088,
+    "cactus": "100,000ex"
   },
   {
     "level": 48,
     "material": "config.ccextras.aincraft.floor5.material2",
     "amount": 90,
     "souls": "2.610 af",
-    "coins": 3272,
-    "cactus": "100 br"
+    "coins": 51329,
+    "cactus": "100,000ey"
   },
   {
     "level": 49,
     "material": "config.ccextras.aincraft.floor10.material1",
     "amount": 38,
     "souls": "11.007 af",
-    "coins": 3486,
-    "cactus": "100 bs"
+    "coins": 54788,
+    "cactus": "100,000ez"
   },
   {
     "level": 50,
     "material": "config.ccextras.aincraft.floor3.material4",
     "amount": 1,
     "souls": "46.416 af",
-    "coins": 3708,
-    "cactus": "100 bt"
+    "coins": 58480,
+    "cactus": "100,000fa"
   },
   {
     "level": 51,
     "material": "config.ccextras.aincraft.floor11.material2",
     "amount": 19,
     "souls": "195.734 af",
-    "coins": 3939,
-    "cactus": "100 bu"
+    "coins": 62421,
+    "cactus": "100,000fb"
   },
   {
     "level": 52,
     "material": "config.ccextras.aincraft.floor10.material3",
     "amount": 7,
     "souls": "825.404 af",
-    "coins": 4180,
-    "cactus": "100 bv"
+    "coins": 66628,
+    "cactus": "100,000fc"
   },
   {
     "level": 53,
     "material": "config.ccextras.aincraft.floor6.material4",
     "amount": 10,
     "souls": "3.481 ag",
-    "coins": 4431,
-    "cactus": "100 bw"
+    "coins": 71118,
+    "cactus": "100,000fd"
   },
   {
     "level": 54,
     "material": "config.ccextras.aincraft.floor8.material3",
     "amount": 41,
     "souls": "14.678 ag",
-    "coins": 4691,
-    "cactus": "100 bx"
+    "coins": 75911,
+    "cactus": "100,000fe"
   },
   {
     "level": 55,
     "material": "config.ccextras.aincraft.floor3.material4",
     "amount": 10,
     "souls": "61.897 ag",
-    "coins": 4961,
-    "cactus": "100 by"
+    "coins": 81026,
+    "cactus": "100,000ff"
   },
   {
     "level": 56,
     "material": "config.ccextras.aincraft.floor10.material1",
     "amount": 207,
     "souls": "261.016 ag",
-    "coins": 5242,
-    "cactus": "100 bz"
+    "coins": 86487,
+    "cactus": "100,000fg"
   },
   {
     "level": 57,
     "material": "config.ccextras.aincraft.floor4.material1",
     "amount": 222,
     "souls": "1.101 ah",
-    "coins": 5533,
-    "cactus": "100 ca"
+    "coins": 92315,
+    "cactus": "100,000fh"
   },
   {
     "level": 58,
     "material": "config.ccextras.aincraft.floor11.material4",
     "amount": 11,
     "souls": "4.642 ah",
-    "coins": 5834,
-    "cactus": "100 cb"
+    "coins": 98536,
+    "cactus": "100,000fi"
   },
   {
     "level": 59,
     "material": "config.ccextras.aincraft.floor8.material4",
     "amount": 11,
     "souls": "19.573 ah",
-    "coins": 6147,
-    "cactus": "100 cc"
+    "coins": 105177,
+    "cactus": "100,000fj"
   },
   {
     "level": 60,
     "material": "config.ccextras.aincraft.floor10.material1",
     "amount": 222,
     "souls": "82.540 ah",
-    "coins": 6470,
-    "cactus": "100 cd"
+    "coins": 112265,
+    "cactus": "100,000fk"
   },
   {
     "level": 61,
     "material": "config.ccextras.aincraft.floor6.material4",
     "amount": 11,
     "souls": "348.070 ah",
-    "coins": 6804,
-    "cactus": "100 ce"
+    "coins": 119830,
+    "cactus": "100,000fl"
   },
   {
     "level": 62,
     "material": "config.ccextras.aincraft.floor13.material2",
     "amount": 119,
     "souls": "1.468 ai",
-    "coins": 7150,
-    "cactus": "100 cf"
+    "coins": 127906,
+    "cactus": "100,000fm"
   },
   {
     "level": 63,
     "material": "config.ccextras.aincraft.floor9.material1",
     "amount": 238,
     "souls": "6.190 ai",
-    "coins": 7507,
-    "cactus": "100 cg"
+    "coins": 136526,
+    "cactus": "100,000fn"
   },
   {
     "level": 64,
     "material": "config.ccextras.aincraft.floor11.material3",
     "amount": 47,
     "souls": "26.102 ai",
-    "coins": 7876,
-    "cactus": "100 ch"
+    "coins": 145726,
+    "cactus": "100,000fo"
   },
   {
     "level": 65,
     "material": "config.ccextras.aincraft.floor14.material2",
     "amount": 25,
     "souls": "110.069 ai",
-    "coins": 8257,
-    "cactus": "100 ci"
+    "coins": 155547,
+    "cactus": "100,000fp"
   },
   {
     "level": 66,
     "material": "config.ccextras.aincraft.floor14.material5",
     "amount": 1,
     "souls": "464.159 ai",
-    "coins": 8650,
-    "cactus": "100 cj"
+    "coins": 166029,
+    "cactus": "100,000fq"
   },
   {
     "level": 67,
     "material": "Spinnfaden",
     "amount": 91,
     "souls": "1.957 aj",
-    "coins": 9055,
-    "cactus": "100 ck"
+    "coins": 177218,
+    "cactus": "100,000fr"
   },
   {
     "level": 68,
     "material": "config.ccextras.aincraft.floor14.material3",
     "amount": 10,
     "souls": "8.254 aj",
-    "coins": 9473,
-    "cactus": "100 cl"
+    "coins": 189161,
+    "cactus": "100,000fs"
   },
   {
     "level": 69,
     "material": "config.ccextras.aincraft.floor13.material5",
     "amount": 2,
     "souls": "34.807 aj",
-    "coins": 9904,
-    "cactus": "100 cm"
+    "coins": 201908,
+    "cactus": "100,000ft"
   },
   {
     "level": 70,
     "material": "config.ccextras.aincraft.floor12.material4",
     "amount": 13,
     "souls": "146.780 aj",
-    "coins": 10347,
-    "cactus": "100 cn"
+    "coins": 215515,
+    "cactus": "100,000fu"
   },
   {
     "level": 71,
     "material": "config.ccextras.aincraft.floor7.material3",
     "amount": 54,
     "souls": "618.966 aj",
-    "coins": 10803,
-    "cactus": "100 co"
+    "coins": 230039,
+    "cactus": "100,000fv"
   },
   {
     "level": 72,
     "material": "config.ccextras.aincraft.floor14.material5",
     "amount": 2,
     "souls": "2.610 ak",
-    "coins": 11273,
-    "cactus": "100 cp"
+    "coins": 245541,
+    "cactus": "100,000fw"
   },
   {
     "level": 73,
     "material": "Dschungelholz",
     "amount": 836,
     "souls": "11.007 ak",
-    "coins": 11755,
-    "cactus": "100 cq"
+    "coins": 262088,
+    "cactus": "100,000fx"
   },
   {
     "level": 74,
     "material": "config.ccextras.aincraft.floor3.material3",
     "amount": 11,
     "souls": "46.416 ak",
-    "coins": 12252,
-    "cactus": "100 cr"
+    "coins": 279751,
+    "cactus": "100,000fy"
   },
   {
     "level": 75,
     "material": "config.ccextras.aincraft.floor12.material5",
     "amount": 1,
     "souls": "195.734 ak",
-    "coins": 12762,
-    "cactus": "100 cs"
+    "coins": 298603,
+    "cactus": "100,000fz"
   },
   {
     "level": 76,
     "material": "config.ccextras.aincraft.floor18.material3",
     "amount": 11,
     "souls": "825.404 ak",
-    "coins": 13286,
-    "cactus": "100 ct"
+    "coins": 318726,
+    "cactus": "100,000ga"
   },
   {
     "level": 77,
     "material": "config.ccextras.aincraft.floor6.material5",
     "amount": 3,
     "souls": "3.481 al",
-    "coins": 13825,
-    "cactus": "100 cu"
+    "coins": 340206,
+    "cactus": "100,000gb"
   },
   {
     "level": 78,
     "material": "config.ccextras.aincraft.floor4.material2",
     "amount": 157,
     "souls": "14.678 al",
-    "coins": 14378,
-    "cactus": "100 cv"
+    "coins": 363132,
+    "cactus": "100,000gc"
   },
   {
     "level": 79,
     "material": "config.ccextras.aincraft.floor5.material1",
     "amount": 13,
     "souls": "61.897 al",
-    "coins": 14945,
-    "cactus": "100 cw"
+    "coins": 387604,
+    "cactus": "100,000gd"
   },
   {
     "level": 80,
     "material": "config.ccextras.aincraft.floor9.material3",
     "amount": 62,
     "souls": "261.016 al",
-    "coins": 15527,
-    "cactus": "100 cx"
+    "coins": 413725,
+    "cactus": "100,000ge"
   },
   {
     "level": 81,
     "material": "config.ccextras.aincraft.floor17.material4",
     "amount": 3,
     "souls": "1.101 am",
-    "coins": 16124,
-    "cactus": "100 cy"
+    "coins": 441606,
+    "cactus": "100,000gf"
   },
   {
     "level": 82,
     "material": "config.ccextras.aincraft.floor7.material1",
     "amount": 67,
     "souls": "4.642 am",
-    "coins": 16736,
-    "cactus": "100 cz"
+    "coins": 471366,
+    "cactus": "100,000gg"
   },
   {
     "level": 83,
     "material": "config.ccextras.aincraft.floor15.material2",
     "amount": 33,
     "souls": "19.573 am",
-    "coins": 17364,
-    "cactus": "100 da"
+    "coins": 503132,
+    "cactus": "100,000gh"
   },
   {
     "level": 84,
     "material": "config.ccextras.aincraft.floor10.material4",
     "amount": 3,
     "souls": "82.540 am",
-    "coins": 18006,
-    "cactus": "100 db"
+    "coins": 537038,
+    "cactus": "100,000gi"
   },
   {
     "level": 85,
     "material": "config.ccextras.aincraft.floor22.material1",
     "amount": 359,
     "souls": "348.070 am",
-    "coins": 18665,
-    "cactus": "100 dc"
+    "coins": 573229,
+    "cactus": "100,000gj"
   },
   {
     "level": 86,
     "material": "config.ccextras.aincraft.floor21.material3",
     "amount": 71,
     "souls": "1.468 an",
-    "coins": 19340,
-    "cactus": "100 dd"
+    "coins": 611860,
+    "cactus": "100,000gk"
   },
   {
     "level": 87,
     "material": "Dschungelholz",
     "amount": 995,
     "souls": "6.190 an",
-    "coins": 20030,
-    "cactus": "100 de"
+    "coins": 653093,
+    "cactus": "100,000gl"
   },
   {
     "level": 88,
     "material": "config.ccextras.aincraft.floor19.material4",
     "amount": 17,
     "souls": "26.102 an",
-    "coins": 20737,
-    "cactus": "100 df"
+    "coins": 697106,
+    "cactus": "100,000gm"
   },
   {
     "level": 89,
     "material": "config.ccextras.aincraft.floor6.material3",
     "amount": 76,
     "souls": "110.069 an",
-    "coins": 21460,
-    "cactus": "100 dg"
+    "coins": 744084,
+    "cactus": "100,000gn"
   },
   {
     "level": 90,
     "material": "config.ccextras.aincraft.floor19.material5",
     "amount": 3,
     "souls": "464.159 an",
-    "coins": 22200,
-    "cactus": "100 dh"
+    "coins": 794228,
+    "cactus": "100,000go"
   },
   {
     "level": 91,
     "material": "config.ccextras.aincraft.floor20.material5",
     "amount": 3,
     "souls": "1.957 ao",
-    "coins": 22956,
-    "cactus": "100 di"
+    "coins": 847752,
+    "cactus": "100,000gp"
   },
   {
     "level": 92,
     "material": "config.ccextras.aincraft.floor23.material3",
     "amount": 76,
     "souls": "8.254 ao",
-    "coins": 23730,
-    "cactus": "100 dj"
+    "coins": 904882,
+    "cactus": "100,000gq"
   },
   {
     "level": 93,
     "material": "config.ccextras.aincraft.floor20.material2",
     "amount": 204,
     "souls": "34.807 ao",
-    "coins": 24521,
-    "cactus": "100 dk"
+    "coins": 965863,
+    "cactus": "100,000gr"
   },
   {
     "level": 94,
     "material": "config.ccextras.aincraft.floor14.material1",
     "amount": 408,
     "souls": "146.780 ao",
-    "coins": 25329,
-    "cactus": "100 dl"
+    "coins": 1030953,
+    "cactus": "100,000gs"
   },
   {
     "level": 95,
     "material": "config.ccextras.aincraft.floor20.material1",
     "amount": 408,
     "souls": "618.966 ao",
-    "coins": 26155,
-    "cactus": "100 dm"
+    "coins": 1100430,
+    "cactus": "100,000gt"
   },
   {
     "level": 96,
     "material": "config.ccextras.aincraft.floor5.material1",
     "amount": 408,
     "souls": "2.610 ap",
-    "coins": 26998,
-    "cactus": "100 dn"
+    "coins": 1174588,
+    "cactus": "100,000gu"
   },
   {
     "level": 97,
     "material": "config.ccextras.aincraft.floor16.material1",
     "amount": 434,
     "souls": "11.007 ap",
-    "coins": 27860,
-    "cactus": "100 do"
+    "coins": 1253744,
+    "cactus": "100,000gv"
   },
   {
     "level": 98,
     "material": "config.ccextras.aincraft.floor23.material3",
     "amount": 86,
     "souls": "46.416 ap",
-    "coins": 28739,
-    "cactus": "100 dp"
+    "coins": 1338235,
+    "cactus": "100,000gw"
   },
   {
     "level": 99,
     "material": "config.ccextras.aincraft.floor21.material3",
     "amount": 86,
     "souls": "195.734 ap",
-    "coins": 29637,
-    "cactus": "100 dq"
+    "coins": 1428420,
+    "cactus": "100,000gx"
   },
   {
     "level": 100,
     "material": "config.ccextras.aincraft.floor9.material4",
     "amount": 21,
     "souls": "825.404 ap",
-    "coins": 30554,
-    "cactus": "100 dr"
+    "coins": 1524682,
+    "cactus": "100,000gy"
   },
   {
     "level": 101,
     "material": "config.ccextras.aincraft.floor24.material3",
     "amount": 92,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 1627431,
+    "cactus": "100,000gz"
   },
   {
     "level": 102,
     "material": "config.ccextras.aincraft.floor6.material2",
     "amount": 230,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 1737104,
+    "cactus": "100,000ha"
   },
   {
     "level": 103,
     "material": "config.ccextras.aincraft.floor11.material4",
     "amount": 23,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 1854169,
+    "cactus": "100,000hb"
   },
   {
     "level": 104,
     "material": "config.ccextras.aincraft.floor24.material4",
     "amount": 23,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 1979123,
+    "cactus": "100,000hc"
   },
   {
     "level": 105,
     "material": "config.ccextras.aincraft.floor22.material4",
     "amount": 24,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 2112497,
+    "cactus": "100,000hd"
   },
   {
     "level": 106,
     "material": "config.ccextras.aincraft.floor22.material1",
     "amount": 490,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 2254859,
+    "cactus": "100,000he"
   },
   {
     "level": 107,

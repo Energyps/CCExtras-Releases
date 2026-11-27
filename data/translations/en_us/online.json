@@ -99,6 +99,7 @@
   "settings.ccextras.online.web.button": "Open link",
   "settings.ccextras.online.web.desc": "Opens a one-time login link (like /ccx web) so you can set your visibility and read direct messages on the website.",
   "settings.ccextras.debug.system.online": "Online features",
+  "settings.ccextras.debug.system.tab_list": "Tab list (header/server logo)",
   "online.ccextras.season.text": "Season %s was started on the CCExtras website. Do you want to do the season reset now?",
   "online.ccextras.season.details": "Resets everything CCExtras collected while playing (pinned blueprints, blueprint search, materials and essences from bags, highest wave, rune blueprints, best values). Your settings, overlays, keys and NECI favourites stay. Your profile of the old season stays visible on the website in the season archive.",
   "online.ccextras.season.yes": "Do season reset",

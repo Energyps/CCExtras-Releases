@@ -9,6 +9,9 @@
   "neci.ccextras.category.charms": "Talismane",
   "neci.ccextras.category.kits": "Kits",
   "neci.ccextras.category.favorites": "Favoriten",
+  "neci.ccextras.filter.activeCount": "%s aktiv",
+  "neci.ccextras.filter.reset": "Alle Filter zurücksetzen",
+  "neci.ccextras.filter.reset.hint": "Rechtsklick auf einen Filter setzt nur diesen zurück.",
   "neci.ccextras.filter.title.all": "Filter",
   "neci.ccextras.filter.title.blueprint": "Bauplan-Filter",
   "neci.ccextras.filter.title.gadget": "Gadget-Filter",
@@ -152,9 +155,15 @@
   "neci.ccextras.filter.abilityKind": "Art",
   "neci.ccextras.filter.title.abilities": "Fähigkeiten-Filter",
   "neci.ccextras.tooltip.unlock": "Freischaltung: ",
+  "neci.ccextras.tooltip.fabrikLevel": "Benötigt Fabriklevel: ",
+  "neci.ccextras.tooltip.fabrikLevelOwn": "(du: %s)",
   "neci.ccextras.tooltip.researchTime": "Forschungszeit: %s Std.",
   "neci.ccextras.tooltip.smithLevel": "ab Schmiedelevel %s",
   "neci.ccextras.category.aspects": "Aspekte",
   "neci.ccextras.aspects.blueprintCount": "%s Baupläne",
-  "neci.ccextras.aspects.blueprintCount.one": "1 Bauplan"
+  "neci.ccextras.aspects.blueprintCount.one": "1 Bauplan",
+  "neci.ccextras.kits.search": "Kit in die Bauplan-Suche",
+  "neci.ccextras.kits.search.hint": "Legt alle Baupläne des Kits, die in dieser Season noch fehlen, in die Bauplan-Suche (je 1×).",
+  "neci.ccextras.kits.searchAdded": "+%s in der Suche",
+  "neci.ccextras.kits.searchNothing": "schon alle in der Suche"
 }

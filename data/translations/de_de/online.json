@@ -99,6 +99,7 @@
   "settings.ccextras.online.web.button": "Link öffnen",
   "settings.ccextras.online.web.desc": "Öffnet einen einmaligen Anmelde-Link (wie /ccx web), damit du auf der Webseite deine Sichtbarkeit einstellen und Direktnachrichten lesen kannst.",
   "settings.ccextras.debug.system.online": "Online-Funktionen",
+  "settings.ccextras.debug.system.tab_list": "Tab-Liste (Kopfzeile/Server-Logo)",
   "online.ccextras.season.text": "Auf der CCExtras-Webseite wurde Season %s gestartet. Möchtest du den Season-Reset jetzt durchführen?",
   "online.ccextras.season.details": "Setzt alles zurück, was CCExtras beim Spielen gesammelt hat (angepinnte Baupläne, Bauplan-Suche, Materialien und Essenzen aus Taschen, höchste Welle, Runenbaupläne, Bestwerte). Deine Einstellungen, Overlays, Tasten und NECI-Favoriten bleiben. Dein Profil der alten Season bleibt auf der Webseite im Season-Archiv sichtbar.",
   "online.ccextras.season.yes": "Season-Reset durchführen",

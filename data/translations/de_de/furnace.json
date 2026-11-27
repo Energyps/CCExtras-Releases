@@ -6,5 +6,16 @@
   "config.ccextras.furnace.material.raw_netherite": "Antiker Schutt",
   "config.ccextras.furnace.material.raw_copper": "Rohes Kupfererz",
   "config.ccextras.furnace.material.raw_iron": "Rohes Eisenerz",
-  "config.ccextras.furnace.material.raw_gold": "Rohes Gold"
+  "config.ccextras.furnace.material.raw_gold": "Rohes Gold",
+  "blacksmith.ccextras.upgrade.furnace": "Ofen",
+  "blacksmith.ccextras.upgrade.anvil": "Amboss",
+  "blacksmith.ccextras.upgrade.filter.both": "Beide",
+  "blacksmith.ccextras.upgrade.filter.coins": "Coins",
+  "blacksmith.ccextras.upgrade.filter.souls": "Seelen",
+  "blacksmith.ccextras.upgrade.method.coins": "Coins + Kaktus",
+  "blacksmith.ccextras.upgrade.method.souls": "Seelen + Material",
+  "blacksmith.ccextras.upgrade.cactus": "Kaktus",
+  "blacksmith.ccextras.upgrade.souls": "Seelen",
+  "blacksmith.ccextras.upgrade.measured": "gemessen",
+  "blacksmith.ccextras.upgrade.current": "aktuell"
 }

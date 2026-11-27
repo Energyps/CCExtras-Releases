@@ -1,0 +1,738 @@
+{
+  "_info": "Essenzen-Farmplan. tiers: je Mob (Name wie in den Essenz-Schlüsseln config.ccextras.essence.<Mob>_Tier_N) die Wellen, ab denen das nächste Tier droppt (Tier = 1 + Anzahl der Werte unter der Welle). waves: gute Farm-Wellen mit Mobs je Durchlauf (nur Mobs mit Ziel-Essenzen). Daten aus CCLive-Utilities (CC0), dort aus der Wiki-Auswertung.",
+  "tiers": {
+    "Pferde": [
+      701,
+      1401,
+      2101,
+      2801,
+      3501,
+      4201,
+      4901,
+      5601,
+      6301,
+      7001,
+      7701
+    ],
+    "Lohen": [
+      710,
+      1410,
+      2110,
+      2810,
+      3510,
+      4210,
+      4910,
+      5610,
+      6310,
+      7010,
+      7710
+    ],
+    "Zombie": [
+      740,
+      1440,
+      2140,
+      2840,
+      3540,
+      4240,
+      4940,
+      5640,
+      6340,
+      7040,
+      7740
+    ],
+    "Husk": [
+      780,
+      1480,
+      2180,
+      2880,
+      3580,
+      4280,
+      4980,
+      5680,
+      6380,
+      7080,
+      7780
+    ],
+    "Wolf": [
+      820,
+      1520,
+      2220,
+      2920,
+      3620,
+      4320,
+      5020,
+      5720,
+      6420,
+      7120,
+      7820
+    ],
+    "Hühner": [
+      870,
+      1570,
+      2270,
+      2970,
+      3670,
+      4370,
+      5070,
+      5770,
+      6470,
+      7170,
+      7870
+    ],
+    "Witherskelett": [
+      850,
+      1550,
+      2250,
+      2950,
+      3650,
+      4350,
+      5050,
+      5750,
+      6450,
+      7150,
+      7850
+    ],
+    "Skelett": [
+      930,
+      1630,
+      2330,
+      3030,
+      3730,
+      4430,
+      5130,
+      5830,
+      6530,
+      7230,
+      7930
+    ],
+    "Stray": [
+      960,
+      1660,
+      2360,
+      3060,
+      3760,
+      4460,
+      5160,
+      5860,
+      6560,
+      7260,
+      7960
+    ],
+    "Ocelot": [
+      901,
+      1601,
+      2301,
+      3001,
+      3701,
+      4401,
+      5101,
+      5801,
+      6501,
+      7201,
+      7901
+    ],
+    "Ziegen": [
+      1001,
+      1701,
+      2401,
+      3101,
+      3801,
+      4501,
+      5201,
+      5901,
+      6601,
+      7301
+    ],
+    "Piglin": [
+      1050,
+      1750,
+      2450,
+      3150,
+      3850,
+      4550,
+      5250,
+      5950,
+      6650,
+      7350
+    ],
+    "Spinnen": [
+      1210,
+      1910,
+      2610,
+      3310,
+      4010,
+      4710,
+      5410,
+      6110,
+      6810,
+      7510
+    ],
+    "Endermite": [
+      1160,
+      1860,
+      2560,
+      3260,
+      3960,
+      4660,
+      5360,
+      6060,
+      6760,
+      7460
+    ],
+    "Bienen": [
+      1110,
+      1810,
+      2510,
+      3210,
+      3910,
+      4610,
+      5310,
+      6010,
+      6710,
+      7410
+    ],
+    "Schildkröten": [
+      1290,
+      1990,
+      2690,
+      3390,
+      4090,
+      4790,
+      5490,
+      6190,
+      6890,
+      7590
+    ],
+    "Hoglin": [
+      1601,
+      2301,
+      3001,
+      3701,
+      4401,
+      5101,
+      5801,
+      6501,
+      7201,
+      7901
+    ],
+    "Creeper": [
+      1510,
+      2210,
+      2910,
+      3610,
+      4310,
+      5010,
+      5710,
+      6410,
+      7110,
+      7810
+    ],
+    "Wächter": [
+      1430,
+      2130,
+      2830,
+      3530,
+      4230,
+      4930,
+      5630,
+      6330,
+      7030,
+      7730
+    ],
+    "Axolotl": [
+      1360,
+      2060,
+      2760,
+      3460,
+      4160,
+      4860,
+      5560,
+      6260,
+      6960,
+      7660
+    ],
+    "Frosch": [
+      2150,
+      2850,
+      3550,
+      4250,
+      4950,
+      5650,
+      6350,
+      7050,
+      7750
+    ],
+    "Zombifizierter_Piglin": [
+      2050,
+      2750,
+      3450,
+      4150,
+      4850,
+      5550,
+      6250,
+      6950,
+      7650
+    ],
+    "Fuchs": [
+      1930,
+      2630,
+      3330,
+      4030,
+      4730,
+      5430,
+      6130,
+      6830,
+      7530
+    ],
+    "Hexe": [
+      1820,
+      2520,
+      3220,
+      3920,
+      4620,
+      5320,
+      6020,
+      6720,
+      7420
+    ],
+    "Schneemann": [
+      1701,
+      2401,
+      3101,
+      3801,
+      4501,
+      5201,
+      5901,
+      6601,
+      7301
+    ],
+    "Skelettpferd": [
+      2701,
+      3401,
+      4101,
+      4801,
+      5501,
+      6201,
+      6901,
+      7601
+    ],
+    "Piglin_Grobian": [
+      2550,
+      3250,
+      3950,
+      4650,
+      5350,
+      6050,
+      6750,
+      7450
+    ],
+    "Enderman": [
+      2410,
+      3110,
+      3810,
+      4510,
+      5210,
+      5910,
+      6610,
+      7310
+    ],
+    "Vindicator": [
+      2280,
+      2980,
+      3680,
+      4380,
+      5080,
+      5780,
+      6480,
+      7180,
+      7880
+    ],
+    "Panda": [
+      2830,
+      3530,
+      4230,
+      4930,
+      5630,
+      6330,
+      7030,
+      7730
+    ],
+    "Zombiepferde": [
+      3310,
+      4010,
+      4710,
+      5410,
+      6110,
+      6810,
+      7510
+    ],
+    "Zoglin": [
+      3130,
+      3830,
+      4530,
+      5230,
+      5930,
+      6630,
+      7330
+    ],
+    "Ertrunkener": [
+      2960,
+      3660,
+      4360,
+      5060,
+      5760,
+      6460,
+      7160,
+      7860
+    ],
+    "Evoker": [
+      3650,
+      4350,
+      5050,
+      5750,
+      6450,
+      7150,
+      7850
+    ],
+    "Polarbär": [
+      3480,
+      4180,
+      4880,
+      5580,
+      6280,
+      6980,
+      7680
+    ],
+    "Wither": [
+      7999,
+      8999,
+      9999
+    ]
+  },
+  "waves": [
+    {
+      "wave": 475,
+      "mobs": 18,
+      "counts": {
+        "Pferde": 6,
+        "Lohen": 4,
+        "Zombie": 4,
+        "Wolf": 3
+      }
+    },
+    {
+      "wave": 825,
+      "mobs": 33,
+      "counts": {
+        "Witherskelett": 12,
+        "Stray": 5,
+        "Wolf": 4
+      }
+    },
+    {
+      "wave": 999,
+      "mobs": 37,
+      "counts": {
+        "Ziegen": 8,
+        "Bienen": 11,
+        "Piglin": 6,
+        "Hühner": 10
+      }
+    },
+    {
+      "wave": 1230,
+      "mobs": 43,
+      "counts": {
+        "Lohen": 7,
+        "Ziegen": 7,
+        "Piglin": 6,
+        "Endermite": 6
+      }
+    },
+    {
+      "wave": 1862,
+      "mobs": 57,
+      "counts": {
+        "Hühner": 13,
+        "Witherskelett": 9,
+        "Lohen": 17,
+        "Skelett": 8
+      }
+    },
+    {
+      "wave": 2384,
+      "mobs": 68,
+      "counts": {
+        "Piglin": 20,
+        "Schneemann": 5,
+        "Bienen": 11,
+        "Wächter": 16,
+        "Witherskelett": 6,
+        "Lohen": 10
+      }
+    },
+    {
+      "wave": 2547,
+      "mobs": 71,
+      "counts": {
+        "Fuchs": 18,
+        "Wolf": 9,
+        "Pferde": 11,
+        "Creeper": 8
+      }
+    },
+    {
+      "wave": 3008,
+      "mobs": 81,
+      "counts": {
+        "Bienen": 15,
+        "Frosch": 20,
+        "Hühner": 9,
+        "Wächter": 20
+      }
+    },
+    {
+      "wave": 3130,
+      "mobs": 83,
+      "counts": {
+        "Lohen": 14,
+        "Zombifizierter_Piglin": 8,
+        "Creeper": 8,
+        "Witherskelett": 27
+      }
+    },
+    {
+      "wave": 3563,
+      "mobs": 92,
+      "counts": {
+        "Hoglin": 8,
+        "Vindicator": 8,
+        "Schildkröten": 20,
+        "Lohen": 17
+      }
+    },
+    {
+      "wave": 3785,
+      "mobs": 97,
+      "counts": {
+        "Hexe": 26,
+        "Spinnen": 8,
+        "Enderman": 9
+      }
+    },
+    {
+      "wave": 4155,
+      "mobs": 104,
+      "counts": {
+        "Axolotl": 12,
+        "Hoglin": 20,
+        "Stray": 12,
+        "Piglin": 28
+      }
+    },
+    {
+      "wave": 4261,
+      "mobs": 106,
+      "counts": {
+        "Schneemann": 29,
+        "Hühner": 16,
+        "Zombie": 19
+      }
+    },
+    {
+      "wave": 4607,
+      "mobs": 114,
+      "counts": {
+        "Endermite": 22,
+        "Lohen": 26,
+        "Piglin": 28
+      }
+    },
+    {
+      "wave": 4848,
+      "mobs": 118,
+      "counts": {
+        "Skelett": 29,
+        "Schneemann": 29,
+        "Spinnen": 30
+      }
+    },
+    {
+      "wave": 4952,
+      "mobs": 120,
+      "counts": {
+        "Stray": 15,
+        "Zoglin": 33,
+        "Panda": 14
+      }
+    },
+    {
+      "wave": 4964,
+      "mobs": 120,
+      "counts": {
+        "Wolf": 24,
+        "Ziegen": 11,
+        "Pferde": 11,
+        "Axolotl": 23,
+        "Wächter": 24
+      }
+    },
+    {
+      "wave": 5346,
+      "mobs": 129,
+      "counts": {
+        "Lohen": 21,
+        "Piglin": 36,
+        "Witherskelett": 30,
+        "Hoglin": 13
+      }
+    },
+    {
+      "wave": 5725,
+      "mobs": 135,
+      "counts": {
+        "Spinnen": 18,
+        "Wächter": 21,
+        "Panda": 17,
+        "Schildkröten": 17
+      }
+    },
+    {
+      "wave": 6182,
+      "mobs": 144,
+      "counts": {
+        "Zombie": 31,
+        "Ziegen": 20
+      }
+    },
+    {
+      "wave": 6312,
+      "mobs": 147,
+      "counts": {
+        "Witherskelett": 17,
+        "Skelett": 41,
+        "Bienen": 40,
+        "Pferde": 17
+      }
+    },
+    {
+      "wave": 6574,
+      "mobs": 152,
+      "counts": {
+        "Piglin": 38,
+        "Polarbär": 48,
+        "Fuchs": 38,
+        "Skelett": 21
+      }
+    },
+    {
+      "wave": 6992,
+      "mobs": 160,
+      "counts": {
+        "Zoglin": 40,
+        "Evoker": 24,
+        "Creeper": 14,
+        "Zombifizierter_Piglin": 23
+      }
+    },
+    {
+      "wave": 7109,
+      "mobs": 162,
+      "counts": {
+        "Endermite": 24,
+        "Husk": 22,
+        "Lohen": 36
+      }
+    },
+    {
+      "wave": 7336,
+      "mobs": 167,
+      "counts": {
+        "Axolotl": 30,
+        "Frosch": 20,
+        "Evoker": 40,
+        "Schildkröten": 25,
+        "Enderman": 28
+      }
+    },
+    {
+      "wave": 7610,
+      "mobs": 172,
+      "counts": {
+        "Wächter": 17,
+        "Ertrunkener": 28,
+        "Schneemann": 47,
+        "Zombiepferde": 25,
+        "Piglin_Grobian": 23
+      }
+    },
+    {
+      "wave": 7853,
+      "mobs": 177,
+      "counts": {
+        "Spinnen": 33,
+        "Creeper": 39,
+        "Fuchs": 26,
+        "Hühner": 14,
+        "Zombie": 21
+      }
+    },
+    {
+      "wave": 8314,
+      "mobs": 186,
+      "counts": {
+        "Axolotl": 23,
+        "Wächter": 47,
+        "Polarbär": 47,
+        "Frosch": 23
+      }
+    },
+    {
+      "wave": 8826,
+      "mobs": 197,
+      "counts": {
+        "Hühner": 39,
+        "Schildkröten": 18,
+        "Endermite": 24,
+        "Hoglin": 25,
+        "Husk": 22
+      }
+    },
+    {
+      "wave": 9192,
+      "mobs": 203,
+      "counts": {
+        "Pferde": 35,
+        "Wolf": 19,
+        "Skelett": 24,
+        "Ertrunkener": 49,
+        "Ziegen": 54
+      }
+    },
+    {
+      "wave": 9316,
+      "mobs": 205,
+      "counts": {
+        "Stray": 41,
+        "Evoker": 26,
+        "Vindicator": 19,
+        "Hexe": 23,
+        "Zombifizierter_Piglin": 27,
+        "Skelettpferd": 20
+      }
+    },
+    {
+      "wave": 9487,
+      "mobs": 208,
+      "counts": {
+        "Bienen": 26,
+        "Piglin": 55,
+        "Ocelot": 24,
+        "Witherskelett": 33,
+        "Panda": 17,
+        "Lohen": 24,
+        "Zoglin": 23
+      }
+    }
+  ]
+}

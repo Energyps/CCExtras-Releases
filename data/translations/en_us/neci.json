@@ -9,6 +9,9 @@
   "neci.ccextras.category.charms": "Charms",
   "neci.ccextras.category.kits": "Kits",
   "neci.ccextras.category.favorites": "Favorites",
+  "neci.ccextras.filter.activeCount": "%s active",
+  "neci.ccextras.filter.reset": "Reset all filters",
+  "neci.ccextras.filter.reset.hint": "Right-click a filter to reset just that one.",
   "neci.ccextras.filter.title.all": "Filter",
   "neci.ccextras.filter.title.blueprint": "Blueprint Filter",
   "neci.ccextras.filter.title.gadget": "Gadget Filter",
@@ -152,9 +155,15 @@
   "neci.ccextras.filter.abilityKind": "Type",
   "neci.ccextras.filter.title.abilities": "Ability filter",
   "neci.ccextras.tooltip.unlock": "Unlock: ",
+  "neci.ccextras.tooltip.fabrikLevel": "Requires factory level: ",
+  "neci.ccextras.tooltip.fabrikLevelOwn": "(you: %s)",
   "neci.ccextras.tooltip.researchTime": "Research time: %s h",
   "neci.ccextras.tooltip.smithLevel": "from smith level %s",
   "neci.ccextras.category.aspects": "Aspects",
   "neci.ccextras.aspects.blueprintCount": "%s blueprints",
-  "neci.ccextras.aspects.blueprintCount.one": "1 blueprint"
+  "neci.ccextras.aspects.blueprintCount.one": "1 blueprint",
+  "neci.ccextras.kits.search": "Kit to blueprint search",
+  "neci.ccextras.kits.search.hint": "Adds every blueprint of the kit still missing this season to the blueprint search (1× each).",
+  "neci.ccextras.kits.searchAdded": "+%s in search",
+  "neci.ccextras.kits.searchNothing": "all already in search"
 }
