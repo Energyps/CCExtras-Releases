@@ -452,6 +452,86 @@
         }
       ]
     },
+    "Gold": {
+      "type": "farmzone",
+      "seasonal": true,
+      "levels": [
+        {
+          "level": "I",
+          "required": 50,
+          "rewards": []
+        },
+        {
+          "level": "II",
+          "required": 100,
+          "rewards": []
+        },
+        {
+          "level": "III",
+          "required": 250,
+          "rewards": [
+            "Schatzsucher [Bauplan #2]"
+          ]
+        },
+        {
+          "level": "IV",
+          "required": 1000,
+          "rewards": [
+            "Goldtriebwerk [Bauplan]"
+          ]
+        },
+        {
+          "level": "V",
+          "required": 2500,
+          "rewards": [
+            "Erzbrecher [Bauplan #4]"
+          ]
+        },
+        {
+          "level": "VI",
+          "required": 5000,
+          "rewards": [
+            "Mangrovensumpf [Lizenz]"
+          ]
+        },
+        {
+          "level": "VII",
+          "required": 10000,
+          "rewards": [
+            "Goldmagnet [Bauplan]"
+          ]
+        },
+        {
+          "level": "VIII",
+          "required": 25000,
+          "rewards": [
+            "Autoschmelzer [Bauplan #3]"
+          ]
+        },
+        {
+          "level": "IX",
+          "required": 50000,
+          "rewards": [
+            "Angel Bauplan [Komponente]: Vergoldet-Rute [Bauplan]",
+            "Angel Bauplan [Komponente]: Vergoldet-Schnur [Bauplan]",
+            "Angel Bauplan [Komponente]: Vergoldet-Rolle [Bauplan]",
+            "Angel Bauplan [Komponente]: Vergoldet-Haken [Bauplan]",
+            "Angel Bauplan [Komponente]: Vergoldet-Köder [Bauplan]",
+            "Angel Bauplan [Komponente]: Vergoldet-Pose [Bauplan]",
+            "Angel Bauplan [Komponente]: Vergoldet-Gewicht [Bauplan]",
+            "Angel Bauplan [Komponente]: Vergoldet-Spinner [Bauplan]"
+          ]
+        },
+        {
+          "level": "X",
+          "required": 100000,
+          "rewards": [
+            "Schaltet die Maschine Gold-Bohrer zum Kauf frei"
+          ]
+        }
+      ],
+      "itemName": "Golderz"
+    },
     "Kohle": {
       "type": "farmzone",
       "seasonal": true,
