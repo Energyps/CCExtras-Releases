@@ -758,6 +758,81 @@
         }
       ]
     },
+    "Mangrove": {
+      "type": "farmzone",
+      "seasonal": true,
+      "levels": [
+        {
+          "level": "I",
+          "required": 50,
+          "rewards": []
+        },
+        {
+          "level": "II",
+          "required": 100,
+          "rewards": []
+        },
+        {
+          "level": "III",
+          "required": 250,
+          "rewards": [
+            "Angel Bauplan [Fischreuse] Mangrovenholz Fischreuse[Bauplan]"
+          ]
+        },
+        {
+          "level": "IV",
+          "required": 1000,
+          "rewards": []
+        },
+        {
+          "level": "V",
+          "required": 2500,
+          "rewards": [
+            "Holzkern [Bauplan]"
+          ]
+        },
+        {
+          "level": "VI",
+          "required": 5000,
+          "rewards": [
+            "Diamantmine [Lizenz]"
+          ]
+        },
+        {
+          "level": "VII",
+          "required": 10000,
+          "rewards": [
+            "Holzhacker [Bauplan #7]"
+          ]
+        },
+        {
+          "level": "VIII",
+          "required": 25000,
+          "rewards": [
+            "Angel Bauplan [Komponente] Gezeitenwurzel-Rute [Bauplan]",
+            "Angel Bauplan [Komponente] Gezeitenwurzel-Schnur [Bauplan]",
+            "Angel Bauplan [Komponente] Gezeitenwurzel-Rolle [Bauplan]",
+            "Angel Bauplan [Komponente] Gezeitenwurzel-Haken [Bauplan]",
+            "Angel Bauplan [Komponente] Gezeitenwurzel-Köder [Bauplan]",
+            "Angel Bauplan [Komponente] Gezeitenwurzel-Pose [Bauplan]",
+            "Angel Bauplan [Komponente] Gezeitenwurzel-Gewicht [Bauplan]",
+            "Angel Bauplan [Komponente] Gezeitenwurzel-Spinner [Bauplan]"
+          ]
+        },
+        {
+          "level": "IX",
+          "required": 50000,
+          "rewards": []
+        },
+        {
+          "level": "X",
+          "required": 100000,
+          "rewards": [
+            "Schaltet die Maschine Mangroven-Säge zum Kauf frei"
+          ]
+        }
+      ]
+    },
     "Smaragdsee": {
       "type": "angeln",
       "seasonal": false,
