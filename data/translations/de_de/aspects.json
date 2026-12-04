@@ -111,5 +111,6 @@
   "aspect.ccextras.wirbelwinds": "Aspekt des Wirbelwinds",
   "aspect.ccextras.wirbelwinds.desc": "Deine Angriffe haben eine Chance von 3% - 10% einen Wirbelangriff auszulösen der 30% - 50% Schaden in höhe deines Basisschadens in einem Umkreis von 2 - 5 Blöcken anrichtet.",
   "aspect.ccextras.wissens": "Aspekt des Wissens",
-  "aspect.ccextras.wissens.desc": "Wenn du einen Gegner besiegst, besteht eine Chance von 1% - 3% das die gewonnene Erfahrung um 1% - 5% erhöht ist."
+  "aspect.ccextras.wissens.desc": "Wenn du einen Gegner besiegst, besteht eine Chance von 1% - 3% das die gewonnene Erfahrung um 1% - 5% erhöht ist.",
+  "aspect.ccextras.pyrolyse.note": "Funktioniert nur zusammen mit dem Aspekt der Flamme: nur brennende Gegner explodieren."
 }

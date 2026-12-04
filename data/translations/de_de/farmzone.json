@@ -15,6 +15,7 @@
   "config.ccextras.farmzone.material.crimson_wood": "Karmesinholz",
   "config.ccextras.farmzone.material.warped_wood": "Wirrwarr Holz",
   "config.ccextras.farmzone.material.echo_crystal": "Echokristall",
+  "config.ccextras.farmzone.material.amethyst": "Amethyst",
   "tooltip.ccextras.location.pond": "Teich: %s (%s)",
   "tooltip.ccextras.location.unlock": "Freigeschaltet mit: %s"
 }

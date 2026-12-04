@@ -42,6 +42,7 @@
   "chat.ccextras.tab.newNotes": "Chat mit dir selbst (Notizen)",
   "chat.ccextras.tab.newTodo": "Neue ToDo-Liste",
   "chat.ccextras.tab.notifyClosed": "Neue Nachrichten bei geschlossenem Chat",
+  "chat.ccextras.tab.unreadBadge": "Neue Nachrichten als Zahl im Tab",
   "chat.ccextras.tab.rename": "Umbenennen",
   "chat.ccextras.tab.rules": "Regeln",
   "chat.ccextras.tab.rulesHint": "Klick bearbeitet · leer speichern = löschen",
@@ -94,5 +95,15 @@
   "chat.ccextras.rule.saved": "Regel gespeichert: passende Nachrichten landen in „%s“.",
   "chat.ccextras.rule.removed": "Regel entfernt.",
   "chat.ccextras.input.rule": "Nachrichtentext, {0} oder * für wechselnde Teile …",
-  "chat.ccextras.input.mode.rule": "Verschiebe-Regel: {0} = beliebiger Text, Farbcodes egal (leer = löschen)"
+  "chat.ccextras.input.mode.rule": "Verschiebe-Regel: {0} = beliebiger Text, Farbcodes egal (leer = löschen)",
+  "chat.ccextras.tab.notifications": "Benachrichtigungen",
+  "chat.ccextras.notifications.filter": "Nach Typ filtern",
+  "chat.ccextras.tab.all": "Alle Tabs",
+  "chat.ccextras.tab.unread": "%s neu",
+  "chat.ccextras.tab.icon": "Symbol",
+  "chat.ccextras.tab.iconDefault": "Standard-Symbol",
+  "chat.ccextras.tab.display": "Anzeige",
+  "chat.ccextras.tab.display.name": "Nur Name",
+  "chat.ccextras.tab.display.both": "Symbol und Name",
+  "chat.ccextras.tab.display.icon": "Nur Symbol"
 }

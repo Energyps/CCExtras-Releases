@@ -42,6 +42,7 @@
   "chat.ccextras.tab.newNotes": "Chat with yourself (notes)",
   "chat.ccextras.tab.newTodo": "New to-do list",
   "chat.ccextras.tab.notifyClosed": "New messages while the chat is closed",
+  "chat.ccextras.tab.unreadBadge": "Show new message count on tab",
   "chat.ccextras.tab.rename": "Rename",
   "chat.ccextras.tab.rules": "Rules",
   "chat.ccextras.tab.rulesHint": "Click edits · save empty = delete",
@@ -94,5 +95,15 @@
   "chat.ccextras.rule.saved": "Rule saved: matching messages go to \"%s\".",
   "chat.ccextras.rule.removed": "Rule removed.",
   "chat.ccextras.input.rule": "Message text, {0} or * for changing parts …",
-  "chat.ccextras.input.mode.rule": "Move rule: {0} = any text, colour codes ignored (empty = delete)"
+  "chat.ccextras.input.mode.rule": "Move rule: {0} = any text, colour codes ignored (empty = delete)",
+  "chat.ccextras.tab.notifications": "Notifications",
+  "chat.ccextras.notifications.filter": "Filter by type",
+  "chat.ccextras.tab.all": "All tabs",
+  "chat.ccextras.tab.unread": "%s new",
+  "chat.ccextras.tab.icon": "Icon",
+  "chat.ccextras.tab.iconDefault": "Default icon",
+  "chat.ccextras.tab.display": "Display",
+  "chat.ccextras.tab.display.name": "Name only",
+  "chat.ccextras.tab.display.both": "Icon and name",
+  "chat.ccextras.tab.display.icon": "Icon only"
 }

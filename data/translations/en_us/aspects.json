@@ -111,5 +111,6 @@
   "aspect.ccextras.wirbelwinds": "Aspect of the Whirlwind",
   "aspect.ccextras.wirbelwinds.desc": "Your attacks have a 3% - 10% chance to trigger a whirlwind attack that deals 30% - 50% of your base damage within 2 - 5 blocks.",
   "aspect.ccextras.wissens": "Aspect of Knowledge",
-  "aspect.ccextras.wissens.desc": "When you defeat an enemy, there is a 1% - 3% chance that the experience gained is increased by 1% - 5%."
+  "aspect.ccextras.wissens.desc": "When you defeat an enemy, there is a 1% - 3% chance that the experience gained is increased by 1% - 5%.",
+  "aspect.ccextras.pyrolyse.note": "Only works together with the Aspect of the Flame: only burning enemies explode."
 }

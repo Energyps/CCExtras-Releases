@@ -85,6 +85,7 @@
   "debug.ccextras.inspector.nearby": "Benannte Entities · %s · %s Blöcke",
   "debug.ccextras.inspector.noEntities": "Keine benannten Entities oder Hologramme in der Nähe.",
   "debug.ccextras.inspector.aincraft": "Aincraft-Erkennung",
+  "debug.ccextras.inspector.aspects": "Aspekte (Kampfeffekte)",
   "debug.ccextras.inspector.weather": "Wetter-Erkennung",
   "debug.ccextras.inspector.bossbar": "Bossbar-Werte",
   "debug.ccextras.inspector.itemCmd": "Custom Model Data",

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "modVersion": "1.9.2-beta.141",
+  "modVersion": "1.9.2-beta.187",
   "files": {
     "neciitems.json": {
       "sha256": "76dd96010dcb94a17d386dd65544e765d2636d3504dd997c86d3366d805b11fa",
@@ -75,8 +75,8 @@
       "size": 41528
     },
     "farmzone_waypoints.json": {
-      "sha256": "96b3a388c7684f2bf9f02fb6600111f14618fb71c66118dd3c002dd8bbdf4560",
-      "size": 50
+      "sha256": "0454255db8d622266964558c7dcf2a524c5224e9d1cf0c8583ef90bd510f0bd1",
+      "size": 104181
     },
     "essence_farm.json": {
       "sha256": "bee5f57b7a7f7026721d54ad148678c0f59d78592ac98d89daec28c33db02dfd",
@@ -99,36 +99,36 @@
       "size": 872
     },
     "translations/de_de/aspects.json": {
-      "sha256": "c68eed52b3ee777cd89c645cafcd5fe8ba8ced95baa82e17c4c4617e67d5c5ec",
-      "size": 13155
+      "sha256": "e157a62ff1ba1d9256ce63a4fc5553c6e2dc56603ffac85256f6e100bf3caa64",
+      "size": 13280
     },
     "translations/de_de/blueprints.json": {
       "sha256": "56a78d84b073371713810b1509cd7eecafa9c2d74334d66dd7ac554d8dfeca8b",
       "size": 164693
     },
     "translations/de_de/ccextrasconfig.json": {
-      "sha256": "63520d80bcdc8b6301e69aecd0aec8dc426daab7b18fc94a9f966ea5daf9a48c",
-      "size": 90273
+      "sha256": "20ddf3db9f572a3011be8cf6a5b5bf552c1abd20fcdeea251a30ab1376d94f81",
+      "size": 118235
     },
     "translations/de_de/charms.json": {
       "sha256": "ab0687d909e9e383fbaf6798e42c7d57a417fbbfd36fcde8a251215b1611e14a",
       "size": 9792
     },
     "translations/de_de/chattabs.json": {
-      "sha256": "3bc9b3d88a29fc088146d6ca33e00acf96e1ba9c8b3efbc2ab8e2d6f23c467fa",
-      "size": 6431
+      "sha256": "99738efc275a40a8c074b43d8dbbb73c28c84efe5ed381f63693b8fa3d80b17a",
+      "size": 6988
     },
     "translations/de_de/debug.json": {
-      "sha256": "9268dc34752dc4e328258788ca65efb97a66ebe0cb3d9b49a665d78ec763f991",
-      "size": 15392
+      "sha256": "1368d567510b132a85e096618b11ab63da6eb57d2142474e1792cb208534043d",
+      "size": 15456
     },
     "translations/de_de/essences.json": {
       "sha256": "7fffd8f64e4adc32119af8b1f51b19d1d058b048a4a6734adb3fa0c663a7849e",
       "size": 10326
     },
     "translations/de_de/farmzone.json": {
-      "sha256": "3c23b560611c8b979bb31fefebcb2b2e2dac76f71eecda4b967e5676096e0336",
-      "size": 1140
+      "sha256": "e122396dc0499ed0b212f17252d61d5472ec04a4a381cefabbbfe61133b0f7ab",
+      "size": 1200
     },
     "translations/de_de/fishingmaterials.json": {
       "sha256": "e1cd7ca4c9458c04b8c51b5e32c64a20fe4302ec391b22f41ecaa0a9f41b2cad",
@@ -147,16 +147,16 @@
       "size": 1485
     },
     "translations/de_de/hud.json": {
-      "sha256": "39d03f981ec715022b5cf32d0c57ee668c1161c354a4a9ecc495ff7142196306",
-      "size": 21117
+      "sha256": "b2c449b15af1adae51adc5d8b4292e1800f42ca553453b81e1c014ef1bf7be74",
+      "size": 40532
     },
     "translations/de_de/materials.json": {
       "sha256": "873d448d8681cc18cc4b8768471d1592f063cbd052c824ab0597bc9ab5524b04",
       "size": 33525
     },
     "translations/de_de/neci.json": {
-      "sha256": "7ddbdb7ad597ad704b2dc31cd6572145b3d32511cf87fb3c19deb0ed37129bac",
-      "size": 9779
+      "sha256": "e0302db1fc864e983527878b21eaf75c81285e9f901ff81e9281e7d869bab9c5",
+      "size": 10991
     },
     "translations/de_de/online.json": {
       "sha256": "0ef5ae2e397dc4998e296a8a72c0fb4f272d3c3426357eaa79c532ec836e7696",
@@ -195,36 +195,36 @@
       "size": 839
     },
     "translations/en_us/aspects.json": {
-      "sha256": "4f4ebc1c675eeabdcd269796cb5375105213a711819af09853bf19169e9a093a",
-      "size": 11654
+      "sha256": "e922dd3426fc1a9d19a801b98f2caab959cc846f6231ff16467ba2362eb0c404",
+      "size": 11772
     },
     "translations/en_us/blueprints.json": {
       "sha256": "377f5da0326ee4a1b34ccda42311dacbea997debfc813c2630644c622e8b29b5",
       "size": 160535
     },
     "translations/en_us/ccextrasconfig.json": {
-      "sha256": "ab3642abae10c2e9dd357ec5717dbd727ab1ddab86a6caa3502b70f817ad15b9",
-      "size": 85346
+      "sha256": "2cf296e0d20533c138221d2a12322159066e5641eb82f34be51b39ede23137b4",
+      "size": 111780
     },
     "translations/en_us/charms.json": {
       "sha256": "9832c14a775f9e57ace283f70cb2e68fbc4c844fac47315473b8823fe484e5ad",
       "size": 9484
     },
     "translations/en_us/chattabs.json": {
-      "sha256": "227a8f4c4b55f402c7d64229b900db530aa912d63fe10182d18b0ac5c26d529f",
-      "size": 5913
+      "sha256": "184b6877402eea5a58a741556f906fae52cdbf9574579393f3aeadccb4b3e2b3",
+      "size": 6452
     },
     "translations/en_us/debug.json": {
-      "sha256": "16cfd16faa2f01c4c1424dbce83d3c848bf6a4c1b407b9ba2753bd0b1cb4f884",
-      "size": 14794
+      "sha256": "f01b6c7ce74a311352624d09447bd10795cc938694aaca34e1cedc9b27474d33",
+      "size": 14860
     },
     "translations/en_us/essences.json": {
       "sha256": "e8ff7f2ea96c5842d14baab657b7bf955acb8ae6b37971fd67712d395b7ae5d2",
       "size": 10381
     },
     "translations/en_us/farmzone.json": {
-      "sha256": "145ba4a7e656e97672a6542f5fecb417ecad5eaf878c5b296264a7c0b8c1a259",
-      "size": 1124
+      "sha256": "a430bd128ea474258cecbc89a8a1df75570ba6411c75e5c43fd5d95d60817d57",
+      "size": 1184
     },
     "translations/en_us/fishingmaterials.json": {
       "sha256": "1c0a183c79e6e854961efcc88e75746fa4f26ccaafd1141c1ef3e03d6df24af0",
@@ -243,16 +243,16 @@
       "size": 1444
     },
     "translations/en_us/hud.json": {
-      "sha256": "1bbf1b52a00c5dee9999dfd7a57787205b35484a567586fa46163945dd20fd20",
-      "size": 20440
+      "sha256": "b13596e53659b45b6a81b1f5d1fb32ccf0c220847894e987fa3b4153757d17eb",
+      "size": 39099
     },
     "translations/en_us/materials.json": {
       "sha256": "bbdf2acbd75cbe223d20eddf3c9ed1afdbdcb7fc36e0a39b24815219569512b2",
       "size": 32882
     },
     "translations/en_us/neci.json": {
-      "sha256": "64168b99ccf901a0b7fc9cb98963562a6153f5d50e2d8ca3efff733e6c676d2e",
-      "size": 9563
+      "sha256": "1c4fe82c60c8b95cd8bfa3283606d27e430c4f696e5f8e3d4a820a27837588cf",
+      "size": 10741
     },
     "translations/en_us/online.json": {
       "sha256": "3f6906373a370d28b4d6437cf18f1809574d7e4d66ee5ed0f179366141875a66",

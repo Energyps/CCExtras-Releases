@@ -85,6 +85,7 @@
   "debug.ccextras.inspector.nearby": "Named entities · %s · %s blocks",
   "debug.ccextras.inspector.noEntities": "No named entities or holograms nearby.",
   "debug.ccextras.inspector.aincraft": "Aincraft detection",
+  "debug.ccextras.inspector.aspects": "Aspects (combat effects)",
   "debug.ccextras.inspector.weather": "Weather detection",
   "debug.ccextras.inspector.bossbar": "Boss bar values",
   "debug.ccextras.inspector.itemCmd": "Custom model data",
