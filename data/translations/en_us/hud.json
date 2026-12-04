@@ -108,6 +108,8 @@
   "hud.ccextras.shinyFish.spawn.noBiome": "A school of shiny fish appeared in the pond %s.",
   "hud.ccextras.shinyFish.despawn": "A school of shiny fish disappeared from the pond %s (%s).",
   "hud.ccextras.shinyFish.despawn.noBiome": "A school of shiny fish disappeared from the pond %s.",
+  "hud.ccextras.shinyFish.clickHint": "Click to teleport to the pond",
+  "hud.ccextras.shinyFish.clickHintKey": "Click or press %s to teleport to the pond",
   "hud.ccextras.waveDirection.north": "the north",
   "hud.ccextras.waveDirection.east": "the east",
   "hud.ccextras.waveDirection.south": "the south",

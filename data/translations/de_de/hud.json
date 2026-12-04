@@ -108,6 +108,8 @@
   "hud.ccextras.shinyFish.spawn.noBiome": "Ein Schwarm glänzender Fische ist im Teich %s erschienen.",
   "hud.ccextras.shinyFish.despawn": "Ein Schwarm glänzender Fische ist aus dem Teich %s (%s) verschwunden.",
   "hud.ccextras.shinyFish.despawn.noBiome": "Ein Schwarm glänzender Fische ist aus dem Teich %s verschwunden.",
+  "hud.ccextras.shinyFish.clickHint": "Klicken, um zum Teich zu teleportieren",
+  "hud.ccextras.shinyFish.clickHintKey": "Klicken oder %s, um zum Teich zu teleportieren",
   "hud.ccextras.waveDirection.north": "Norden",
   "hud.ccextras.waveDirection.east": "Osten",
   "hud.ccextras.waveDirection.south": "Süden",

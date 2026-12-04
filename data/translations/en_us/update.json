@@ -1,6 +1,7 @@
 {
   "update.ccextras.whatsNew.title": "New in CCExtras %s",
   "update.ccextras.whatsNew.close": "Continue",
+  "update.ccextras.whatsNew.empty": "There are no changelog entries for this version.",
   "update.ccextras.title": "CCExtras update",
   "update.ccextras.available": "Version %s is available (installed: %s)",
   "update.ccextras.downloading": "Downloading … %s %%",
