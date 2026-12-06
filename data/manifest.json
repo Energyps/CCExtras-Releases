@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "modVersion": "1.9.2-beta.211",
+  "modVersion": "1.9.2-beta.214",
   "files": {
     "neciitems.json": {
       "sha256": "7ff4bb9b1cc604296a04ebe7296da715c671a7742c8b0c57201e3f33affa803b",
@@ -35,8 +35,8 @@
       "size": 850
     },
     "anvil_prices.json": {
-      "sha256": "d5c8474fc7e8c17637e78e799b579f3ea40bfb28a5ff09630913db98dea55d3e",
-      "size": 35235
+      "sha256": "69a8725d9dd0ec82cd685c6b920f1af3d452262e7dba2446d5b8a79c7270d350",
+      "size": 35227
     },
     "furnace_prices.json": {
       "sha256": "c20ca04385045139aa7d58aac2ee4273aba8776100a860f03ba5e3f910c6d38a",
