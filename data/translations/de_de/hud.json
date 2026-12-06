@@ -623,5 +623,7 @@
   "hud.ccextras.farmzoneResource.combo": "Kombo",
   "hud.ccextras.farmzoneResource.noCombo": "Keine Kombo",
   "hud.ccextras.upgradeGoal.title": "Upgrade-Ziel",
-  "hud.ccextras.upgradeGoal.levelUnknown": "Level unbekannt: Upgrade-Menü einmal öffnen"
+  "hud.ccextras.upgradeGoal.levelUnknown": "Level unbekannt: Upgrade-Menü einmal öffnen",
+  "hud.ccextras.upgradeGoal.reached": "Genug für das Upgrade-Ziel",
+  "hud.ccextras.upgradeGoal.reachedMany": "%s Materialien für das Upgrade-Ziel gesammelt"
 }

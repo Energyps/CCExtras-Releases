@@ -74,6 +74,85 @@
         }
       ]
     },
+    "Diamant": {
+      "type": "farmzone",
+      "seasonal": true,
+      "levels": [
+        {
+          "level": "I",
+          "required": 50,
+          "rewards": []
+        },
+        {
+          "level": "II",
+          "required": 100,
+          "rewards": []
+        },
+        {
+          "level": "III",
+          "required": 250,
+          "rewards": [
+            "Schatzsucher [Bauplan #3]"
+          ]
+        },
+        {
+          "level": "IV",
+          "required": 1000,
+          "rewards": [
+            "Verteilgungskern [Bauplan #1]"
+          ]
+        },
+        {
+          "level": "V",
+          "required": 2500,
+          "rewards": [
+            "Modultasche [Bauplan #4]"
+          ]
+        },
+        {
+          "level": "VI",
+          "required": 5000,
+          "rewards": [
+            "Schwefelfelder [Lizenz]"
+          ]
+        },
+        {
+          "level": "VII",
+          "required": 10000,
+          "rewards": [
+            "Erzbrecher [Bauplan #5]"
+          ]
+        },
+        {
+          "level": "VIII",
+          "required": 25000,
+          "rewards": [
+            "Diamantmagnet [Bauplan]"
+          ]
+        },
+        {
+          "level": "IX",
+          "required": 50000,
+          "rewards": [
+            "Angel Bauplan [Komponente]: Diamant-Rute [Bauplan]",
+            "Angel Bauplan [Komponente]: Diamant-Schnur [Bauplan]",
+            "Angel Bauplan [Komponente]: Diamant-Rolle [Bauplan]",
+            "Angel Bauplan [Komponente]: Diamant-Haken [Bauplan]",
+            "Angel Bauplan [Komponente]: Diamant-Köder [Bauplan]",
+            "Angel Bauplan [Komponente]: Diamant-Pose [Bauplan]",
+            "Angel Bauplan [Komponente]: Diamant-Gewicht [Bauplan]",
+            "Angel Bauplan [Komponente]: Diamant-Spinner [Bauplan]"
+          ]
+        },
+        {
+          "level": "X",
+          "required": 100000,
+          "rewards": [
+            "Schaltet die Maschine Diamant-Bohrer zum Kauf frei"
+          ]
+        }
+      ]
+    },
     "Dschungelholz": {
       "type": "farmzone",
       "seasonal": true,
@@ -829,6 +908,95 @@
           "required": 100000,
           "rewards": [
             "Schaltet die Maschine Pilz-Säge zum Kauf frei"
+          ]
+        }
+      ]
+    },
+    "Rußwasserteich": {
+      "type": "angeln",
+      "seasonal": false,
+      "levels": [
+        {
+          "level": "I",
+          "required": 10,
+          "rewards": [
+            "Modifier: Bergbauertrag Chance +2%",
+            "Angel Bauplan [Komponente]: Aschensümpfe-Rute [Bauplan]"
+          ]
+        },
+        {
+          "level": "II",
+          "required": 20,
+          "rewards": [
+            "Modifier: Bergbauertrag Chance +2%",
+            "Angel Bauplan [Komponente]: Aschensümpfe-Schnur [Bauplan]"
+          ]
+        },
+        {
+          "level": "III",
+          "required": 50,
+          "rewards": [
+            "Modifier: Bergbauertrag Chance +2%",
+            "Angel Bauplan [Komponente]: Aschensümpfe-Rolle [Bauplan]"
+          ]
+        },
+        {
+          "level": "IV",
+          "required": 100,
+          "rewards": [
+            "Modifier: Bergbauertrag Chance +2%",
+            "Angel Bauplan [Komponente]: Aschensümpfe-Haken [Bauplan]"
+          ]
+        },
+        {
+          "level": "V",
+          "required": 250,
+          "rewards": [
+            "Modifier: Bergbauertrag Chance +2%",
+            "Angel Bauplan [Komponente]: Aschensümpfe-Pose [Bauplan]"
+          ]
+        },
+        {
+          "level": "VI",
+          "required": 500,
+          "rewards": [
+            "Modifier: Bergbauertrag Chance +2%",
+            "Modifier: Schmelz Geschwindigkeit +2%",
+            "Angel Bauplan [Komponente]: Aschensümpfe-Spinner [Bauplan]"
+          ]
+        },
+        {
+          "level": "VII",
+          "required": 1000,
+          "rewards": [
+            "Modifier: Bergbauertrag Chance +2%",
+            "Modifier: Schmelz Geschwindigkeit +2%",
+            "Angel Bauplan [Komponente]: Aschensümpfe-Gewicht [Bauplan]"
+          ]
+        },
+        {
+          "level": "VIII",
+          "required": 2500,
+          "rewards": [
+            "Modifier: Bergbauertrag Chance +2%",
+            "Modifier: Schmelz Geschwindigkeit +2%",
+            "Angel Bauplan [Komponente]: Aschensümpfe-Köder [Bauplan]"
+          ]
+        },
+        {
+          "level": "IX",
+          "required": 5000,
+          "rewards": [
+            "Modifier: Bergbauertrag Chance +2%",
+            "Modifier: Schmelz Geschwindigkeit +2%"
+          ]
+        },
+        {
+          "level": "X",
+          "required": 10000,
+          "rewards": [
+            "Modifier: Bergbauertrag Chance +2%",
+            "Modifier: Schmelz Geschwindigkeit +2%"
           ]
         }
       ]

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "modVersion": "1.9.2-beta.215",
+  "modVersion": "1.9.2-beta.217",
   "files": {
     "neciitems.json": {
       "sha256": "ea66ab27be22e19d59b4313e59a476caeb5c850e03bed7c7651c9ddb34cc98bf",
@@ -51,8 +51,8 @@
       "size": 30023
     },
     "farmzone_collections.json": {
-      "sha256": "adbd0403f00605bf4d532ff93d2589e1d661103e3af1a4d5852c4a10d7f9a425",
-      "size": 24253
+      "sha256": "d748a57a03bc8be10a477348e2aef687ab67d91e010fcdf1976e4706998a28e6",
+      "size": 28795
     },
     "aincraft_info.json": {
       "sha256": "db6a90647365369ea46cdee6df66b49c913281fe20cc1d40166e239ec7aa7b23",
@@ -143,8 +143,8 @@
       "size": 1485
     },
     "translations/de_de/hud.json": {
-      "sha256": "7d6b1398c6a24d2f578c0d8b86d768cc09c85137984c4ccb5ece934503100245",
-      "size": 40659
+      "sha256": "0bbf50fe59420f655b9f78cc9d58028edf2a48264b60c4f2087623d45069dbe9",
+      "size": 40820
     },
     "translations/de_de/materials.json": {
       "sha256": "873d448d8681cc18cc4b8768471d1592f063cbd052c824ab0597bc9ab5524b04",
@@ -235,8 +235,8 @@
       "size": 1444
     },
     "translations/en_us/hud.json": {
-      "sha256": "483a0d8a043ee408cf2be0fe5bc11e97dfb1d7f2bb8b8a63e7f6d7b6c0dd9007",
-      "size": 39211
+      "sha256": "a47ef8b9211288ba0037ba763301ae4ed4ab27ecef3cec03deb2e84827493d52",
+      "size": 39369
     },
     "translations/en_us/materials.json": {
       "sha256": "bbdf2acbd75cbe223d20eddf3c9ed1afdbdcb7fc36e0a39b24815219569512b2",
