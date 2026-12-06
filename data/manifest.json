@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "modVersion": "1.9.2-beta.196",
+  "modVersion": "1.9.2-beta.209",
   "files": {
     "neciitems.json": {
-      "sha256": "76dd96010dcb94a17d386dd65544e765d2636d3504dd997c86d3366d805b11fa",
-      "size": 3612938
+      "sha256": "7ff4bb9b1cc604296a04ebe7296da715c671a7742c8b0c57201e3f33affa803b",
+      "size": 3612950
     },
     "Essence.json": {
       "sha256": "3eea4927d42855812576e1bc813f90d744e3363c1d3d89203f76ff6230e2d39e",
@@ -35,8 +35,8 @@
       "size": 850
     },
     "anvil_prices.json": {
-      "sha256": "ad4aba5a108797819cfb96667d1d308341afbb1dd627e25fce0f5a3cf2c8df17",
-      "size": 17078
+      "sha256": "d5c8474fc7e8c17637e78e799b579f3ea40bfb28a5ff09630913db98dea55d3e",
+      "size": 35235
     },
     "furnace_prices.json": {
       "sha256": "ee287f61d82d3b7103fc862e94d5355db50b95568c23f79f36ac7da25d85e6d4",
@@ -107,8 +107,8 @@
       "size": 164693
     },
     "translations/de_de/ccextrasconfig.json": {
-      "sha256": "6eb4fe64f2a52f936f9460a86cdc6d53e93a4470b4676ac98d4d686d1c1e519f",
-      "size": 119474
+      "sha256": "aa8502179dd2a0c622d900ce9091d98c73f18443d0f3fb04977e47e480465e92",
+      "size": 119910
     },
     "translations/de_de/charms.json": {
       "sha256": "ab0687d909e9e383fbaf6798e42c7d57a417fbbfd36fcde8a251215b1611e14a",
@@ -147,20 +147,20 @@
       "size": 1485
     },
     "translations/de_de/hud.json": {
-      "sha256": "9332511b9f5283dba3ff2028ac0665b207b2266a8f4f3d47f4ce9f7bca008695",
-      "size": 40703
+      "sha256": "6668316d976ddda9793674e5343d200ac4f95db168eb3452a83da5a0b2261f8a",
+      "size": 40515
     },
     "translations/de_de/materials.json": {
       "sha256": "873d448d8681cc18cc4b8768471d1592f063cbd052c824ab0597bc9ab5524b04",
       "size": 33525
     },
     "translations/de_de/neci.json": {
-      "sha256": "e0302db1fc864e983527878b21eaf75c81285e9f901ff81e9281e7d869bab9c5",
-      "size": 10991
+      "sha256": "e31a5a1aa18a8a4c03595010ff3071208c661e143f8801749bf76c43d1cf69ee",
+      "size": 11285
     },
     "translations/de_de/online.json": {
-      "sha256": "0ef5ae2e397dc4998e296a8a72c0fb4f272d3c3426357eaa79c532ec836e7696",
-      "size": 9380
+      "sha256": "d9989bcfbd6afaffe6ec2262e404565a4758cb465936a0cc73aebb92b8d072e8",
+      "size": 9464
     },
     "translations/de_de/rarity.json": {
       "sha256": "a13703b086f11c757c1fc36120e27166c6d08cc2d32f9e290a5c89176b2eb4c7",
@@ -203,8 +203,8 @@
       "size": 160535
     },
     "translations/en_us/ccextrasconfig.json": {
-      "sha256": "21832d96b1ee0245bb8de2a163403c86f400bb62b77bbb969267dbf3b06c141c",
-      "size": 112951
+      "sha256": "2a4472ea7dcf207c5b6e00c6743a217b7803f963ffe3a9bb5b51d869143b07a6",
+      "size": 113336
     },
     "translations/en_us/charms.json": {
       "sha256": "9832c14a775f9e57ace283f70cb2e68fbc4c844fac47315473b8823fe484e5ad",
@@ -243,20 +243,20 @@
       "size": 1444
     },
     "translations/en_us/hud.json": {
-      "sha256": "c23585b7df95e92a749fba20a0f524d677fb3010de427998e6e6af1e24e0071a",
-      "size": 39256
+      "sha256": "94f3fcca0118212aa109df9f35bd77f6a68b0f2b404552e0f911b9cc1a2ff336",
+      "size": 39071
     },
     "translations/en_us/materials.json": {
       "sha256": "bbdf2acbd75cbe223d20eddf3c9ed1afdbdcb7fc36e0a39b24815219569512b2",
       "size": 32882
     },
     "translations/en_us/neci.json": {
-      "sha256": "1c4fe82c60c8b95cd8bfa3283606d27e430c4f696e5f8e3d4a820a27837588cf",
-      "size": 10741
+      "sha256": "bbe18ce14d4165ab9654cd916439f3d51228a4b1d3100bfb8bbfbf4873c7273e",
+      "size": 11034
     },
     "translations/en_us/online.json": {
-      "sha256": "3f6906373a370d28b4d6437cf18f1809574d7e4d66ee5ed0f179366141875a66",
-      "size": 8817
+      "sha256": "d7ecb1040db8936aa54083ad3d040b3ba122106d71b5345166170c514f30974d",
+      "size": 8905
     },
     "translations/en_us/rarity.json": {
       "sha256": "b97fed1223ea79e2019f48aaa1cace4808f96b83c2eaca60c77f7b95e85156a1",

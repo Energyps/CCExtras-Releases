@@ -150522,7 +150522,7 @@
       "displayName": "Machtkristall der Gier",
       "description": "Erhöht die Menge der fallen gelassenen Münzen.",
       "details": [
-        "Jedes Level: ≈ (0,2 × Level² + Level) x 0,495"
+        "Zusätzliche Coins: 2 × (Level − 1) (Lv 6 = 10, Lv 7 = 12)"
       ],
       "tags": [
         "machtkristall",
