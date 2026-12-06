@@ -852,79 +852,359 @@
     "material": "config.ccextras.aincraft.floor4.material4",
     "amount": 24,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 2406816,
+    "cactus": "100,000hf"
   },
   {
     "level": 108,
     "material": "config.ccextras.aincraft.floor11.material1",
     "amount": 490,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 2569013,
+    "cactus": "100,000hg"
   },
   {
     "level": 109,
     "material": "config.ccextras.aincraft.floor15.material2",
     "amount": 259,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 2742140,
+    "cactus": "100,000hh"
   },
   {
     "level": 110,
     "material": "config.ccextras.aincraft.floor25.material4",
     "amount": 25,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 2926935,
+    "cactus": "100,000hi"
   },
   {
     "level": 111,
     "material": "config.ccextras.aincraft.floor5.material2",
     "amount": 259,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 3124182,
+    "cactus": "100,000hj"
   },
   {
     "level": 112,
     "material": "config.ccextras.aincraft.floor7.material1",
     "amount": 519,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 3334723,
+    "cactus": "100,000hk"
   },
   {
     "level": 113,
     "material": "config.ccextras.aincraft.floor21.material2",
     "amount": 275,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 3559452,
+    "cactus": "100,000hl"
   },
   {
     "level": 114,
     "material": "config.ccextras.aincraft.floor9.material4",
     "amount": 27,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 3799326,
+    "cactus": "100,000hm"
   },
   {
     "level": 115,
     "material": "config.ccextras.aincraft.floor19.material4",
     "amount": 27,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 4055365,
+    "cactus": "100,000hn"
   },
   {
     "level": 116,
     "material": "Eisenbarren",
     "amount": 1516,
     "souls": "-1",
-    "coins": -1,
-    "cactus": "-1"
+    "coins": 4328658,
+    "cactus": "100,000ho"
+  },
+  {
+    "level": 117,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 4620369,
+    "cactus": "100,000hp"
+  },
+  {
+    "level": 118,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 4931739,
+    "cactus": "100,000hq"
+  },
+  {
+    "level": 119,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 5264092,
+    "cactus": "100,000hr"
+  },
+  {
+    "level": 120,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 5618842,
+    "cactus": "100,000hs"
+  },
+  {
+    "level": 121,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 5997500,
+    "cactus": "100,000ht"
+  },
+  {
+    "level": 122,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 6401675,
+    "cactus": "100,000hu"
+  },
+  {
+    "level": 123,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 6833088,
+    "cactus": "100,000hv"
+  },
+  {
+    "level": 124,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 7293574,
+    "cactus": "100,000hw"
+  },
+  {
+    "level": 125,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 7785092,
+    "cactus": "100,000hx"
+  },
+  {
+    "level": 126,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 8309734,
+    "cactus": "100,000hy"
+  },
+  {
+    "level": 127,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 8869733,
+    "cactus": "100,000hz"
+  },
+  {
+    "level": 128,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 9467469,
+    "cactus": "100,000ia"
+  },
+  {
+    "level": 129,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 10105488,
+    "cactus": "100,000ib"
+  },
+  {
+    "level": 130,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 10786503,
+    "cactus": "100,000ic"
+  },
+  {
+    "level": 131,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 11513412,
+    "cactus": "100,000id"
+  },
+  {
+    "level": 132,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 12289308,
+    "cactus": "100,000ie"
+  },
+  {
+    "level": 133,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 13117493,
+    "cactus": "100,000if"
+  },
+  {
+    "level": 134,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 14001489,
+    "cactus": "100,000ig"
+  },
+  {
+    "level": 135,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 14945058,
+    "cactus": "100,000ih"
+  },
+  {
+    "level": 136,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 15952214,
+    "cactus": "100,000ii"
+  },
+  {
+    "level": 137,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 17027244,
+    "cactus": "100,000ij"
+  },
+  {
+    "level": 138,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 18174721,
+    "cactus": "100,000ik"
+  },
+  {
+    "level": 139,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 19399526,
+    "cactus": "100,000il"
+  },
+  {
+    "level": 140,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 20706872,
+    "cactus": "100,000im"
+  },
+  {
+    "level": 141,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 22102322,
+    "cactus": "100,000in"
+  },
+  {
+    "level": 142,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 23591811,
+    "cactus": "100,000io"
+  },
+  {
+    "level": 143,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 25181678,
+    "cactus": "100,000ip"
+  },
+  {
+    "level": 144,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 26878687,
+    "cactus": "100,000iq"
+  },
+  {
+    "level": 145,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 28690058,
+    "cactus": "100,000ir"
+  },
+  {
+    "level": 146,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 30623499,
+    "cactus": "100,000is"
+  },
+  {
+    "level": 147,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 32687236,
+    "cactus": "100,000it"
+  },
+  {
+    "level": 148,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 34890049,
+    "cactus": "100,000iu"
+  },
+  {
+    "level": 149,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 37241311,
+    "cactus": "100,000iv"
+  },
+  {
+    "level": 150,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 39751026,
+    "cactus": "100,000iw"
+  },
+  {
+    "level": 151,
+    "material": "",
+    "amount": -1,
+    "souls": "-1",
+    "coins": 42429873,
+    "cactus": "100,000ix"
   }
 ]

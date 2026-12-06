@@ -621,5 +621,7 @@
   "hud.ccextras.farmzoneResource.title": "Resource",
   "hud.ccextras.farmzoneResource.waiting": "Mine to detect",
   "hud.ccextras.farmzoneResource.combo": "Combo",
-  "hud.ccextras.farmzoneResource.noCombo": "No combo"
+  "hud.ccextras.farmzoneResource.noCombo": "No combo",
+  "hud.ccextras.upgradeGoal.title": "Upgrade goal",
+  "hud.ccextras.upgradeGoal.levelUnknown": "Level unknown: open the upgrade menu once"
 }

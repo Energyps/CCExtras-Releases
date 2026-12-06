@@ -194,7 +194,6 @@
   "settings.ccextras.debug.system.translation": "Übersetzung",
   "settings.ccextras.debug.system.blacksmith": "Schmied",
   "settings.ccextras.debug.system.neci": "NECI",
-  "settings.ccextras.debug.system.recycler": "Recycler",
   "settings.ccextras.debug.system.mk_level": "MK-Level",
   "settings.ccextras.debug.system.resource_pack": "Resource Pack",
   "settings.ccextras.saveTextures": "Texturen exportieren",
@@ -1191,5 +1190,10 @@
   "settings.ccextras.aspectRequirement.desc": "Fester Wert, den dieser Wert erreichen muss: mindestens so hoch, bei „kleiner ist besser“ höchstens so hoch. Kommazahlen eintippen (z. B. 9,5), mit − und + in 0,1-Schritten (Shift = 1). Leer bzw. 0 = beliebig. Links steht der mögliche Bereich.",
   "settings.ccextras.aspectRequirement.any": "beliebig",
   "settings.ccextras.aspectRequirement.min": "mind.",
-  "settings.ccextras.aspectRequirement.max": "max."
+  "settings.ccextras.aspectRequirement.max": "max.",
+  "settings.ccextras.upgradePriceLists": "Preislisten im Upgrade-Menü",
+  "settings.ccextras.upgradePriceLists.desc": "Zeigt im Upgrade-Menü von Amboss und Ofen zwei Listen (Coins + Kaktus, Seelen + Material), die zum aktuellen Level springen. Ein Klick auf eine Stufe setzt sie als Ziel.",
+  "settings.ccextras.upgradeGoal": "Upgrade-Ziel im HUD",
+  "settings.ccextras.upgradeGoal.desc": "Zählt alle Coins, Kaktus, Seelen und Materialien bis zu den gesetzten Ziel-Leveln von Amboss und Ofen zusammen, mit deinem Bestand – wie die Gesamtkosten der Baupläne.",
+  "settings.ccextras.overallHide.UpgradeGoalOverlay": "Upgrade-Ziel"
 }

@@ -194,7 +194,6 @@
   "settings.ccextras.debug.system.translation": "Translation",
   "settings.ccextras.debug.system.blacksmith": "Blacksmith",
   "settings.ccextras.debug.system.neci": "NECI",
-  "settings.ccextras.debug.system.recycler": "Recycler",
   "settings.ccextras.debug.system.mk_level": "MK level",
   "settings.ccextras.debug.system.resource_pack": "Resource Pack",
   "settings.ccextras.saveTextures": "Export textures",
@@ -1191,5 +1190,10 @@
   "settings.ccextras.aspectRequirement.desc": "Fixed value this value has to reach: at least this high, for “lower is better” at most this high. Type decimals (e.g. 9.5), − and + step by 0.1 (Shift = 1). Empty or 0 = any. The possible range is shown on the left.",
   "settings.ccextras.aspectRequirement.any": "any",
   "settings.ccextras.aspectRequirement.min": "min.",
-  "settings.ccextras.aspectRequirement.max": "max."
+  "settings.ccextras.aspectRequirement.max": "max.",
+  "settings.ccextras.upgradePriceLists": "Price lists in the upgrade menu",
+  "settings.ccextras.upgradePriceLists.desc": "Shows two lists in the anvil and furnace upgrade menu (coins + cactus, souls + material) that jump to your current level. Clicking a level sets it as your goal.",
+  "settings.ccextras.upgradeGoal": "Upgrade goal in the HUD",
+  "settings.ccextras.upgradeGoal.desc": "Adds up all coins, cactus, souls and materials up to the goal levels of anvil and furnace, with your stock – like the total blueprint costs.",
+  "settings.ccextras.overallHide.UpgradeGoalOverlay": "Upgrade goal"
 }

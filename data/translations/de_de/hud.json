@@ -621,5 +621,7 @@
   "hud.ccextras.farmzoneResource.title": "Ressource",
   "hud.ccextras.farmzoneResource.waiting": "Abbauen zum Erkennen",
   "hud.ccextras.farmzoneResource.combo": "Kombo",
-  "hud.ccextras.farmzoneResource.noCombo": "Keine Kombo"
+  "hud.ccextras.farmzoneResource.noCombo": "Keine Kombo",
+  "hud.ccextras.upgradeGoal.title": "Upgrade-Ziel",
+  "hud.ccextras.upgradeGoal.levelUnknown": "Level unbekannt: Upgrade-Menü einmal öffnen"
 }

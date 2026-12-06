@@ -17,5 +17,13 @@
   "blacksmith.ccextras.upgrade.cactus": "Cactus",
   "blacksmith.ccextras.upgrade.souls": "Souls",
   "blacksmith.ccextras.upgrade.measured": "measured",
-  "blacksmith.ccextras.upgrade.current": "current"
+  "blacksmith.ccextras.upgrade.current": "current",
+  "blacksmith.ccextras.upgrade.target": "Goal",
+  "blacksmith.ccextras.upgrade.targetHint": "Click a level = goal",
+  "blacksmith.ccextras.upgrade.noTarget": "No goal – click a level or press +",
+  "blacksmith.ccextras.upgrade.materialCount": "%s materials",
+  "blacksmith.ccextras.upgrade.missing": "%s levels without price",
+  "blacksmith.ccextras.upgrade.rowTitle": "Reach level %s",
+  "blacksmith.ccextras.upgrade.clickTarget": "Click: set as goal",
+  "blacksmith.ccextras.upgrade.clickClear": "Click: remove goal"
 }

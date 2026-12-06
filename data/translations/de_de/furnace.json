@@ -17,5 +17,13 @@
   "blacksmith.ccextras.upgrade.cactus": "Kaktus",
   "blacksmith.ccextras.upgrade.souls": "Seelen",
   "blacksmith.ccextras.upgrade.measured": "gemessen",
-  "blacksmith.ccextras.upgrade.current": "aktuell"
+  "blacksmith.ccextras.upgrade.current": "aktuell",
+  "blacksmith.ccextras.upgrade.target": "Ziel",
+  "blacksmith.ccextras.upgrade.targetHint": "Klick auf Stufe = Ziel",
+  "blacksmith.ccextras.upgrade.noTarget": "Kein Ziel – Stufe anklicken oder + drücken",
+  "blacksmith.ccextras.upgrade.materialCount": "%s Materialien",
+  "blacksmith.ccextras.upgrade.missing": "%s Stufen ohne Preis",
+  "blacksmith.ccextras.upgrade.rowTitle": "Level %s erreichen",
+  "blacksmith.ccextras.upgrade.clickTarget": "Klick: als Ziel setzen",
+  "blacksmith.ccextras.upgrade.clickClear": "Klick: Ziel entfernen"
 }
