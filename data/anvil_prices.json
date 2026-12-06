@@ -513,33 +513,33 @@
   },
   {
     "level": 65,
-    "material": "config.ccextras.aincraft.floor14.material2",
-    "amount": 25,
-    "souls": "110.069 ai",
+    "material": "config.ccextras.aincraft.floor9.material1",
+    "amount": 282,
+    "souls": "110,068ai",
     "coins": 609,
     "cactus": "100,000ci"
   },
   {
     "level": 66,
-    "material": "config.ccextras.aincraft.floor14.material5",
-    "amount": 1,
-    "souls": "464.159 ai",
+    "material": "config.ccextras.aincraft.floor11.material3",
+    "amount": 56,
+    "souls": "464,158ai",
     "coins": 650,
     "cactus": "100,000cj"
   },
   {
     "level": 67,
-    "material": "config.ccextras.aincraft.floor43.material1",
-    "amount": 183,
-    "souls": "1.957 aj",
+    "material": "config.ccextras.anvil.material.spider_silk",
+    "amount": 936,
+    "souls": "1,957aj",
     "coins": 693,
     "cactus": "100,000ck"
   },
   {
     "level": 68,
-    "material": "config.ccextras.aincraft.floor14.material3",
-    "amount": 10,
-    "souls": "8.254 aj",
+    "material": "config.ccextras.anvil.material.cloth",
+    "amount": 520,
+    "souls": "8,254aj",
     "coins": 740,
     "cactus": "100,000cl"
   },
