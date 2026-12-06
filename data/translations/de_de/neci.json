@@ -182,6 +182,7 @@
   "neci.ccextras.group.equipment": "Ausrüstung",
   "neci.ccextras.group.knowledge": "Wissen",
   "neci.ccextras.powerCrystal.formula": "ⓘ Berechnet: Lv %s → %s · Lv %s → %s",
+  "neci.ccextras.powerCrystal.formula.single": "ⓘ Berechnet: Lv %s → %s",
   "neci.ccextras.powerCrystal.formula.stages": "ⓘ Berechnet Lv %s: %s",
   "neci.ccextras.powerCrystal.formula.stagesNext": "   Lv %s: %s",
   "neci.ccextras.powerCrystal.stageChance.mehrfachtreffer": "%s Kill %s",

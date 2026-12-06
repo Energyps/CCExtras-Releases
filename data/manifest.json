@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "modVersion": "1.9.2-beta.214",
+  "modVersion": "1.9.2-beta.215",
   "files": {
     "neciitems.json": {
-      "sha256": "7ff4bb9b1cc604296a04ebe7296da715c671a7742c8b0c57201e3f33affa803b",
-      "size": 3612950
+      "sha256": "ea66ab27be22e19d59b4313e59a476caeb5c850e03bed7c7651c9ddb34cc98bf",
+      "size": 3612983
     },
     "Essence.json": {
       "sha256": "3eea4927d42855812576e1bc813f90d744e3363c1d3d89203f76ff6230e2d39e",
@@ -17,6 +17,10 @@
     "MKXP.json": {
       "sha256": "f480f1da8dc34d004ef1d965d0ec28b81410c0dc58253792029ed86bcb3af633",
       "size": 11905
+    },
+    "MKGier.json": {
+      "sha256": "3f248066020352fa8c4f0e2cfe40df91c2fa3b60aeb09cd8ac4247abf42d2d5a",
+      "size": 3066
     },
     "Aspekte.json": {
       "sha256": "b91648cf6dc4930f68b32b7ddda96b04a3a1e74cda807799206a1ceb2efe6960",
@@ -99,8 +103,8 @@
       "size": 164693
     },
     "translations/de_de/ccextrasconfig.json": {
-      "sha256": "75b0f087ae0e093a600b9eaeb5e18c37f68565f9713003150cb7e3412f14f979",
-      "size": 120489
+      "sha256": "38a2ed663264d36509411c4abbdb572482fa8ee6e9d84312faad09877193f06b",
+      "size": 121070
     },
     "translations/de_de/charms.json": {
       "sha256": "ab0687d909e9e383fbaf6798e42c7d57a417fbbfd36fcde8a251215b1611e14a",
@@ -147,8 +151,8 @@
       "size": 33525
     },
     "translations/de_de/neci.json": {
-      "sha256": "e31a5a1aa18a8a4c03595010ff3071208c661e143f8801749bf76c43d1cf69ee",
-      "size": 11285
+      "sha256": "c64cec49e193a69ef4475ad4346ed04f2bcc18c47b36f4cf867a8add4aa37670",
+      "size": 11363
     },
     "translations/de_de/online.json": {
       "sha256": "d9989bcfbd6afaffe6ec2262e404565a4758cb465936a0cc73aebb92b8d072e8",
@@ -191,8 +195,8 @@
       "size": 160535
     },
     "translations/en_us/ccextrasconfig.json": {
-      "sha256": "c9264cf8cda7a3f561ddb82bb831d8ec57c8d5e53f9aea687985be98cd55827c",
-      "size": 113883
+      "sha256": "3cbab797d6b6b32a4a95806c026a53831d8a21945e230fe4906149efb1438de1",
+      "size": 114422
     },
     "translations/en_us/charms.json": {
       "sha256": "9832c14a775f9e57ace283f70cb2e68fbc4c844fac47315473b8823fe484e5ad",
@@ -239,8 +243,8 @@
       "size": 32882
     },
     "translations/en_us/neci.json": {
-      "sha256": "bbe18ce14d4165ab9654cd916439f3d51228a4b1d3100bfb8bbfbf4873c7273e",
-      "size": 11034
+      "sha256": "17029a5d0e4df1fb3268cfefcef6dc1511b469a87a964dc8f918c5064330b034",
+      "size": 11113
     },
     "translations/en_us/online.json": {
       "sha256": "d7ecb1040db8936aa54083ad3d040b3ba122106d71b5345166170c514f30974d",
