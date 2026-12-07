@@ -912,6 +912,95 @@
         }
       ]
     },
+    "Erzschimmer See": {
+      "type": "angeln",
+      "seasonal": false,
+      "levels": [
+        {
+          "level": "I",
+          "required": 10,
+          "rewards": [
+            "Modifier: Münz Chance +2%",
+            "Angel Bauplan [Komponente]: Schimmertiefen-Rute [Bauplan]"
+          ]
+        },
+        {
+          "level": "II",
+          "required": 20,
+          "rewards": [
+            "Modifier: Münz Chance +2%",
+            "Angel Bauplan [Komponente]: Schimmertiefen-Schnur [Bauplan]"
+          ]
+        },
+        {
+          "level": "III",
+          "required": 50,
+          "rewards": [
+            "Modifier: Münz Chance +2%",
+            "Angel Bauplan [Komponente]: Schimmertiefen-Rolle [Bauplan]"
+          ]
+        },
+        {
+          "level": "IV",
+          "required": 100,
+          "rewards": [
+            "Modifier: Münz Chance +2%",
+            "Angel Bauplan [Komponente]: Schimmertiefen-Haken [Bauplan]"
+          ]
+        },
+        {
+          "level": "V",
+          "required": 250,
+          "rewards": [
+            "Modifier: Münz Chance +2%",
+            "Angel Bauplan [Komponente]: Schimmertiefen-Pose [Bauplan]"
+          ]
+        },
+        {
+          "level": "VI",
+          "required": 500,
+          "rewards": [
+            "Modifier: Münz Chance +2%",
+            "Modifier: Amboss Kapazität +2%",
+            "Angel Bauplan [Komponente]: Schimmertiefen-Spinner [Bauplan]"
+          ]
+        },
+        {
+          "level": "VII",
+          "required": 1000,
+          "rewards": [
+            "Modifier: Münz Chance +2%",
+            "Modifier: Amboss Kapazität +2%",
+            "Angel Bauplan [Komponente]: Schimmertiefen-Gewicht [Bauplan]"
+          ]
+        },
+        {
+          "level": "VIII",
+          "required": 2500,
+          "rewards": [
+            "Modifier: Münz Chance +2%",
+            "Modifier: Amboss Kapazität +2%",
+            "Angel Bauplan [Komponente]: Schimmertiefen-Köder [Bauplan]"
+          ]
+        },
+        {
+          "level": "IX",
+          "required": 5000,
+          "rewards": [
+            "Modifier: Münz Chance +2%",
+            "Modifier: Amboss Kapazität +2%"
+          ]
+        },
+        {
+          "level": "X",
+          "required": 10000,
+          "rewards": [
+            "Modifier: Münz Chance +2%",
+            "Modifier: Amboss Kapazität +2%"
+          ]
+        }
+      ]
+    },
     "Rußwasserteich": {
       "type": "angeln",
       "seasonal": false,
