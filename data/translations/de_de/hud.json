@@ -632,5 +632,12 @@
   "hud.ccextras.upgradeGoal.title": "Upgrade-Ziel",
   "hud.ccextras.upgradeGoal.levelUnknown": "Level unbekannt: Upgrade-Menü einmal öffnen",
   "hud.ccextras.upgradeGoal.reached": "Genug für das Upgrade-Ziel",
-  "hud.ccextras.upgradeGoal.reachedMany": "%s Materialien für das Upgrade-Ziel gesammelt"
+  "hud.ccextras.upgradeGoal.reachedMany": "%s Materialien für das Upgrade-Ziel gesammelt",
+  "hud.ccextras.shreds.title": "Pergamentfetzen",
+  "hud.ccextras.shreds.total": "Erhalten",
+  "hud.ccextras.shreds.perHour": "Pro Stunde",
+  "hud.ccextras.shreds.time": "Sitzung",
+  "hud.ccextras.pricklets.title": "Pricklets",
+  "hud.ccextras.pricklets.pricklets": "Pricklets",
+  "hud.ccextras.pricklets.thorns": "Dornen"
 }

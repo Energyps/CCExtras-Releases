@@ -632,5 +632,12 @@
   "hud.ccextras.upgradeGoal.title": "Upgrade goal",
   "hud.ccextras.upgradeGoal.levelUnknown": "Level unknown: open the upgrade menu once",
   "hud.ccextras.upgradeGoal.reached": "Enough for the upgrade goal",
-  "hud.ccextras.upgradeGoal.reachedMany": "%s materials collected for the upgrade goal"
+  "hud.ccextras.upgradeGoal.reachedMany": "%s materials collected for the upgrade goal",
+  "hud.ccextras.shreds.title": "Paper shreds",
+  "hud.ccextras.shreds.total": "Received",
+  "hud.ccextras.shreds.perHour": "Per hour",
+  "hud.ccextras.shreds.time": "Session",
+  "hud.ccextras.pricklets.title": "Pricklets",
+  "hud.ccextras.pricklets.pricklets": "Pricklets",
+  "hud.ccextras.pricklets.thorns": "Thorns"
 }
