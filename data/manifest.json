@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "modVersion": "1.9.2-beta.219",
+  "modVersion": "1.9.2-beta.224",
   "files": {
     "neciitems.json": {
-      "sha256": "ea66ab27be22e19d59b4313e59a476caeb5c850e03bed7c7651c9ddb34cc98bf",
-      "size": 3612983
+      "sha256": "a78dc103eba976afd0b77edc719811a9f17c1356cd59b5d07d71132375804092",
+      "size": 3616483
     },
     "Essence.json": {
       "sha256": "3eea4927d42855812576e1bc813f90d744e3363c1d3d89203f76ff6230e2d39e",
@@ -63,8 +63,8 @@
       "size": 301595
     },
     "sword_rotation.json": {
-      "sha256": "6d54f88652b7c42ba85cab07dbc97a417d67e4c897fd8185c072af1ced530d8e",
-      "size": 1536
+      "sha256": "a8f75856aee3f13a1069b5a107f9e791d1537593606e618dc3985d7430d03a7a",
+      "size": 2003
     },
     "fish_species.json": {
       "sha256": "23a3419986e6535968931c70a8b49de02ecdae67a2807a2910ebdeaebcdb83e3",
@@ -151,8 +151,8 @@
       "size": 33525
     },
     "translations/de_de/neci.json": {
-      "sha256": "c64cec49e193a69ef4475ad4346ed04f2bcc18c47b36f4cf867a8add4aa37670",
-      "size": 11363
+      "sha256": "9c3609b203bf0b07ae922ed9d49838d3a8cda4f302595e3eb5b83cebe0c01780",
+      "size": 11513
     },
     "translations/de_de/online.json": {
       "sha256": "d9989bcfbd6afaffe6ec2262e404565a4758cb465936a0cc73aebb92b8d072e8",
@@ -243,8 +243,8 @@
       "size": 32882
     },
     "translations/en_us/neci.json": {
-      "sha256": "17029a5d0e4df1fb3268cfefcef6dc1511b469a87a964dc8f918c5064330b034",
-      "size": 11113
+      "sha256": "affc86efb2426dc985d42b65fd756677ab98f76aa4580e2e706b40be850a9ef2",
+      "size": 11260
     },
     "translations/en_us/online.json": {
       "sha256": "d7ecb1040db8936aa54083ad3d040b3ba122106d71b5345166170c514f30974d",

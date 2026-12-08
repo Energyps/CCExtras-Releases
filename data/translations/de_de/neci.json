@@ -74,6 +74,8 @@
   "neci.ccextras.kit.swordRotation": "Schwert-Rotation",
   "neci.ccextras.swordRotation.stage": "Ebene %s",
   "neci.ccextras.swordRotation.anvil": "%s · Amboss %s",
+  "neci.ccextras.swordRotation.anvilMaterial": "%s · Amboss",
+  "neci.ccextras.swordRotation.optional": "%s optional (Vampirsäbel bleibt gültig)",
   "neci.ccextras.swordRotation.noAnvil": "Kein Amboss-Material",
   "neci.ccextras.swordRotation.main": "Main",
   "neci.ccextras.swordRotation.offhand": "Offhand",

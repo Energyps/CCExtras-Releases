@@ -74,6 +74,8 @@
   "neci.ccextras.kit.swordRotation": "Sword Rotation",
   "neci.ccextras.swordRotation.stage": "Stage %s",
   "neci.ccextras.swordRotation.anvil": "%s · Anvil %s",
+  "neci.ccextras.swordRotation.anvilMaterial": "%s · Anvil",
+  "neci.ccextras.swordRotation.optional": "%s optional (Vampire Saber stays valid)",
   "neci.ccextras.swordRotation.noAnvil": "No anvil material",
   "neci.ccextras.swordRotation.main": "Main hand",
   "neci.ccextras.swordRotation.offhand": "Offhand",
