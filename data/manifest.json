@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "modVersion": "1.9.2-beta.225",
+  "modVersion": "1.9.2-beta.227",
   "files": {
     "neciitems.json": {
       "sha256": "a78dc103eba976afd0b77edc719811a9f17c1356cd59b5d07d71132375804092",
@@ -51,8 +51,8 @@
       "size": 30023
     },
     "farmzone_collections.json": {
-      "sha256": "c12184b6e56e861a502004035254022743b46a1de7b96190d256650277c090d8",
-      "size": 31225
+      "sha256": "04cd802bf3a9331f3eccb2a20affd0585a1cb1889f6a0b4a04868818885dcbcc",
+      "size": 33563
     },
     "aincraft_info.json": {
       "sha256": "db6a90647365369ea46cdee6df66b49c913281fe20cc1d40166e239ec7aa7b23",
@@ -103,8 +103,8 @@
       "size": 164693
     },
     "translations/de_de/ccextrasconfig.json": {
-      "sha256": "b23e7e2905ab1f6c5709a703580ff6c5c7a2a66f6dcf1fca019f97328badeac5",
-      "size": 125965
+      "sha256": "a8665aba419ab8b9c1ff1e9eb88b00d2ecb39013027f6624ee49e662cd8bd18b",
+      "size": 126922
     },
     "translations/de_de/charms.json": {
       "sha256": "ab0687d909e9e383fbaf6798e42c7d57a417fbbfd36fcde8a251215b1611e14a",
@@ -199,8 +199,8 @@
       "size": 160535
     },
     "translations/en_us/ccextrasconfig.json": {
-      "sha256": "8076338d57ad06115e24052f64c3b770a53e026ac83b88c26353a477951e2b43",
-      "size": 118947
+      "sha256": "b6c861387a0042a0262f600052ece01312f1305838b90e330ec0a6295c208c40",
+      "size": 119847
     },
     "translations/en_us/charms.json": {
       "sha256": "9832c14a775f9e57ace283f70cb2e68fbc4c844fac47315473b8823fe484e5ad",

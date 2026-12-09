@@ -1242,5 +1242,16 @@
   "settings.ccextras.recyclerYield.desc": "Remembers the decay rate from “Material amount” per material once chat confirms the adding, and shows it colored in the “Mob materials” tooltips (from 75 % green, from 50 % yellow, from 25 % orange, below red).",
   "settings.ccextras.recyclerYieldReset": "New month",
   "settings.ccextras.recyclerYieldReset.button": "Reset",
-  "settings.ccextras.recyclerYieldReset.desc": "Sets all materials back to 100 %. Opening a material in the recycler takes over the real value anyway."
+  "settings.ccextras.recyclerYieldReset.desc": "Sets all materials back to 100 %. Opening a material in the recycler takes over the real value anyway.",
+  "inventoryLayers.ccextras.forging": "Forging conditions",
+  "inventoryLayers.ccextras.aspects": "Matching aspects",
+  "inventoryLayers.ccextras.markers": "Item markers (equipped, full experience)",
+  "inventoryLayers.ccextras.crystals": "Upgradable power crystals",
+  "inventoryLayers.ccextras.pricklets": "Pricklet rarity and element",
+  "inventoryLayers.ccextras.disassemble": "Disassemble selection",
+  "inventoryLayers.ccextras.on": "§aShown",
+  "inventoryLayers.ccextras.off": "§cHidden",
+  "inventoryLayers.ccextras.hint": "§7Left click: toggle · Right click: only this / all",
+  "settings.ccextras.inventoryLayerButtons": "Marker buttons in inventories",
+  "settings.ccextras.inventoryLayerButtons.desc": "Left of the inventory there is a button for every marker shown in the menu (forging conditions, aspects, item markers …) to show or hide it. Right click shows only that marker."
 }

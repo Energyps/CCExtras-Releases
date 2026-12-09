@@ -1242,5 +1242,16 @@
   "settings.ccextras.recyclerYield.desc": "Merkt sich je Material die Verfallsrate aus „Materialien Anzahl“, sobald der Chat das Hinzufügen bestätigt, und zeigt sie in den Tooltips von „Mob-Materialien“ farbig an (ab 75 % grün, ab 50 % gelb, ab 25 % orange, darunter rot).",
   "settings.ccextras.recyclerYieldReset": "Neuer Monat",
   "settings.ccextras.recyclerYieldReset.button": "Zurücksetzen",
-  "settings.ccextras.recyclerYieldReset.desc": "Setzt alle Materialien wieder auf 100 %. Öffnest du ein Material im Recycler, übernimmt die Mod ohnehin den echten Wert."
+  "settings.ccextras.recyclerYieldReset.desc": "Setzt alle Materialien wieder auf 100 %. Öffnest du ein Material im Recycler, übernimmt die Mod ohnehin den echten Wert.",
+  "inventoryLayers.ccextras.forging": "Schmiedezustände",
+  "inventoryLayers.ccextras.aspects": "Passende Aspekte",
+  "inventoryLayers.ccextras.markers": "Item-Markierungen (ausgerüstet, volle Erfahrung)",
+  "inventoryLayers.ccextras.crystals": "Aufwertbare Machtkristalle",
+  "inventoryLayers.ccextras.pricklets": "Pricklet-Seltenheit und Element",
+  "inventoryLayers.ccextras.disassemble": "Zerlegen-Auswahl",
+  "inventoryLayers.ccextras.on": "§aEingeblendet",
+  "inventoryLayers.ccextras.off": "§cAusgeblendet",
+  "inventoryLayers.ccextras.hint": "§7Linksklick: umschalten · Rechtsklick: nur diese / alle",
+  "settings.ccextras.inventoryLayerButtons": "Markierungs-Knöpfe im Inventar",
+  "settings.ccextras.inventoryLayerButtons.desc": "Links neben dem Inventar steht für jede Markierung, die im Menü vorkommt (Schmiedezustände, Aspekte, Item-Markierungen …), ein Knopf zum Ein- und Ausblenden. Rechtsklick zeigt nur diese eine Markierung."
 }
