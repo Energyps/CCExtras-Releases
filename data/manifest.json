@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "modVersion": "1.9.2-beta.239",
+  "modVersion": "1.9.2-beta.240",
   "files": {
     "neciitems.json": {
       "sha256": "a78dc103eba976afd0b77edc719811a9f17c1356cd59b5d07d71132375804092",
@@ -51,8 +51,8 @@
       "size": 30023
     },
     "farmzone_collections.json": {
-      "sha256": "049537d4ecbcd8cad8b8a5f7028b6c26b259d2155a84ba93e3b12da97e0d6d85",
-      "size": 37884
+      "sha256": "e14d6752930d63ed4c254b546f21889eea6827569df59e457f4ee0e0f988e0ee",
+      "size": 40465
     },
     "aincraft_info.json": {
       "sha256": "db6a90647365369ea46cdee6df66b49c913281fe20cc1d40166e239ec7aa7b23",

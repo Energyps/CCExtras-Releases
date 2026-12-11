@@ -985,6 +985,96 @@
         }
       ]
     },
+    "Blutwasser See": {
+      "type": "angeln",
+      "seasonal": false,
+      "levels": [
+        {
+          "level": "I",
+          "required": 10,
+          "rewards": [
+            "Modifier: Amboss Geschwindigkeit +2%",
+            "Angel Bauplan [Komponente]: Blutgezeiten-Rute [Bauplan]"
+          ]
+        },
+        {
+          "level": "II",
+          "required": 20,
+          "rewards": [
+            "Modifier: Amboss Geschwindigkeit +2%",
+            "Angel Bauplan [Komponente]: Blutgezeiten-Schnur [Bauplan]"
+          ]
+        },
+        {
+          "level": "III",
+          "required": 50,
+          "rewards": [
+            "Modifier: Amboss Geschwindigkeit +2%",
+            "Angel Bauplan [Komponente]: Blutgezeiten-Rolle [Bauplan]"
+          ]
+        },
+        {
+          "level": "IV",
+          "required": 100,
+          "rewards": [
+            "Modifier: Amboss Geschwindigkeit +2%",
+            "Angel Bauplan [Komponente]: Blutgezeiten-Haken [Bauplan]"
+          ]
+        },
+        {
+          "level": "V",
+          "required": 250,
+          "rewards": [
+            "Modifier: Amboss Geschwindigkeit +2%",
+            "Angel Bauplan [Komponente]: Blutgezeiten-Pose [Bauplan]"
+          ]
+        },
+        {
+          "level": "VI",
+          "required": 500,
+          "rewards": [
+            "Modifier: Amboss Geschwindigkeit +2%",
+            "Modifier: Bergbau Erfahrung +2%",
+            "Angel Bauplan [Komponente]: Blutgezeiten-Spinner [Bauplan]"
+          ]
+        },
+        {
+          "level": "VII",
+          "required": 1000,
+          "rewards": [
+            "Modifier: Amboss Geschwindigkeit +2%",
+            "Modifier: Bergbau Erfahrung +2%",
+            "Angel Bauplan [Komponente]: Blutgezeiten-Gewicht [Bauplan]"
+          ]
+        },
+        {
+          "level": "VIII",
+          "required": 2500,
+          "rewards": [
+            "Modifier: Amboss Geschwindigkeit +2%",
+            "Modifier: Bergbau Erfahrung +2%",
+            "Angel Bauplan [Komponente]: Blutgezeiten-Köder [Bauplan]"
+          ]
+        },
+        {
+          "level": "IX",
+          "required": 5000,
+          "rewards": [
+            "Modifier: Amboss Geschwindigkeit +2%",
+            "Modifier: Bergbau Erfahrung +2%",
+            "Angel Bauplan [Komponente]: Prismarin-Rute [Bauplan]"
+          ]
+        },
+        {
+          "level": "X",
+          "required": 10000,
+          "rewards": [
+            "Modifier: Amboss Geschwindigkeit +2%",
+            "Modifier: Bergbau Erfahrung +2%"
+          ]
+        }
+      ]
+    },
     "Erzschimmer See": {
       "type": "angeln",
       "seasonal": false,
