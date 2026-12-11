@@ -912,6 +912,79 @@
         }
       ]
     },
+    "Schwefel": {
+      "type": "farmzone",
+      "seasonal": true,
+      "levels": [
+        {
+          "level": "I",
+          "required": 50,
+          "rewards": []
+        },
+        {
+          "level": "II",
+          "required": 100,
+          "rewards": []
+        },
+        {
+          "level": "III",
+          "required": 250,
+          "rewards": [
+            "Schatzsucher [Bauplan #4]"
+          ]
+        },
+        {
+          "level": "IV",
+          "required": 1000,
+          "rewards": []
+        },
+        {
+          "level": "V",
+          "required": 2500,
+          "rewards": []
+        },
+        {
+          "level": "VI",
+          "required": 5000,
+          "rewards": [
+            "Quartzmine [Lizenz]"
+          ]
+        },
+        {
+          "level": "VII",
+          "required": 10000,
+          "rewards": [
+            "Erzbrecher [Bauplan #6]"
+          ]
+        },
+        {
+          "level": "VIII",
+          "required": 25000,
+          "rewards": []
+        },
+        {
+          "level": "IX",
+          "required": 50000,
+          "rewards": [
+            "Angel Bauplan [Komponente]: Schwefel-Rute [Bauplan]",
+            "Angel Bauplan [Komponente]: Schwefel-Schnur [Bauplan]",
+            "Angel Bauplan [Komponente]: Schwefel-Rolle [Bauplan]",
+            "Angel Bauplan [Komponente]: Schwefel-Haken [Bauplan]",
+            "Angel Bauplan [Komponente]: Schwefel-Köder [Bauplan]",
+            "Angel Bauplan [Komponente]: Schwefel-Pose [Bauplan]",
+            "Angel Bauplan [Komponente]: Schwefel-Gewicht [Bauplan]",
+            "Angel Bauplan [Komponente]: Schwefel-Spinner [Bauplan]"
+          ]
+        },
+        {
+          "level": "X",
+          "required": 100000,
+          "rewards": [
+            "Schaltet die Maschine Schwefel-Bohrer zum Kauf frei"
+          ]
+        }
+      ]
+    },
     "Erzschimmer See": {
       "type": "angeln",
       "seasonal": false,

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "modVersion": "1.9.2-beta.234",
+  "modVersion": "1.9.2-beta.239",
   "files": {
     "neciitems.json": {
       "sha256": "a78dc103eba976afd0b77edc719811a9f17c1356cd59b5d07d71132375804092",
@@ -51,8 +51,8 @@
       "size": 30023
     },
     "farmzone_collections.json": {
-      "sha256": "7f3ba3d4b99f3faa45701bc04afdd4247a7f3d6b9dd0bbd00a04daa03ef41069",
-      "size": 36022
+      "sha256": "049537d4ecbcd8cad8b8a5f7028b6c26b259d2155a84ba93e3b12da97e0d6d85",
+      "size": 37884
     },
     "aincraft_info.json": {
       "sha256": "db6a90647365369ea46cdee6df66b49c913281fe20cc1d40166e239ec7aa7b23",
@@ -103,8 +103,8 @@
       "size": 164693
     },
     "translations/de_de/ccextrasconfig.json": {
-      "sha256": "2fd2ffe62866e0caa3972ebd163ce5235b235ea08929f619b554bf83c8f72874",
-      "size": 127933
+      "sha256": "bf3b283c74796ae4ae8504df0bfa88fecdfdb266b0714c6b620b9b6c53120fba",
+      "size": 129000
     },
     "translations/de_de/charms.json": {
       "sha256": "ab0687d909e9e383fbaf6798e42c7d57a417fbbfd36fcde8a251215b1611e14a",
@@ -143,8 +143,8 @@
       "size": 1485
     },
     "translations/de_de/hud.json": {
-      "sha256": "6e900065f82ecf2a929bbf0732ebca71acb08450882faef49f126fbff2142aea",
-      "size": 41773
+      "sha256": "655d8cbed8039bc3902f4e54784be5f7e31a3d2868e4ecfba137c2abffc46567",
+      "size": 41987
     },
     "translations/de_de/materials.json": {
       "sha256": "873d448d8681cc18cc4b8768471d1592f063cbd052c824ab0597bc9ab5524b04",
@@ -171,8 +171,8 @@
       "size": 541
     },
     "translations/de_de/stats.json": {
-      "sha256": "06f81af4969069109dcaf8b30fa148020595900af84945c894692e68d9ef50b7",
-      "size": 2480
+      "sha256": "e16f01044ad88ada18ee7e426a8f3c6c08b97f30958eb6fa5bab9117d7ae8007",
+      "size": 2717
     },
     "translations/de_de/update.json": {
       "sha256": "09c3ce7f1bdc636f15c09cca746dade801dd89368d74eae3f4c408132ce5b5a6",
@@ -199,8 +199,8 @@
       "size": 160535
     },
     "translations/en_us/ccextrasconfig.json": {
-      "sha256": "0a2cb1cfc5061d60c80c1f780ba73c362accf334c22db0eb8c4236964ab5ce42",
-      "size": 120810
+      "sha256": "06c0c2de0c391ac573f6854784db3ce66d91f1b2c205e2cd00965ea0c88ed777",
+      "size": 121818
     },
     "translations/en_us/charms.json": {
       "sha256": "9832c14a775f9e57ace283f70cb2e68fbc4c844fac47315473b8823fe484e5ad",
@@ -239,8 +239,8 @@
       "size": 1444
     },
     "translations/en_us/hud.json": {
-      "sha256": "511a10c6721a0eface91de82c88faad199f500e302777c0ec6dae694d4cd9cdf",
-      "size": 40325
+      "sha256": "400ab6edec4f3e37f5e5f749ac91911b1665995082c3885d092f0ce4d0634a34",
+      "size": 40520
     },
     "translations/en_us/materials.json": {
       "sha256": "bbdf2acbd75cbe223d20eddf3c9ed1afdbdcb7fc36e0a39b24815219569512b2",
@@ -267,8 +267,8 @@
       "size": 504
     },
     "translations/en_us/stats.json": {
-      "sha256": "d58806e3670af4627a4c9de3cf996508f46523856152e81c45f8c2665a591027",
-      "size": 2415
+      "sha256": "3577cd2a80ac4797e04c8066eebf1e9a738cceb2e9ff871a512aca5f5482b63e",
+      "size": 2654
     },
     "translations/en_us/update.json": {
       "sha256": "164ec440b53dd2912ace0f9ff5d97fa5ef8a835ec9e741ba729a58afbea99aca",
