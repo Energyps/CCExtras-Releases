@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nextId": 898,
+  "nextId": 943,
   "points": [
     {
       "id": 3,
@@ -1542,7 +1542,8 @@
       "z": 102.8,
       "biome": "Schwefelfelder",
       "links": [
-        143
+        143,
+        898
       ]
     },
     {
@@ -9806,6 +9807,502 @@
       "links": [
         896
       ]
+    },
+    {
+      "id": 898,
+      "x": -175.3,
+      "y": 79.0,
+      "z": 99.2,
+      "biome": "Schwefelfelder",
+      "links": [
+        144,
+        899
+      ]
+    },
+    {
+      "id": 899,
+      "x": -175.1,
+      "y": 81.5,
+      "z": 97.2,
+      "biome": "Schwefelfelder",
+      "links": [
+        898,
+        900
+      ]
+    },
+    {
+      "id": 900,
+      "x": -172.1,
+      "y": 81.2,
+      "z": 96.9,
+      "biome": "Schwefelfelder",
+      "links": [
+        899,
+        901
+      ]
+    },
+    {
+      "id": 901,
+      "x": -169.8,
+      "y": 83.2,
+      "z": 96.5,
+      "biome": "Schwefelfelder",
+      "links": [
+        900,
+        902
+      ]
+    },
+    {
+      "id": 902,
+      "x": -168.3,
+      "y": 85.0,
+      "z": 94.5,
+      "biome": "Schwefelfelder",
+      "links": [
+        901,
+        903
+      ]
+    },
+    {
+      "id": 903,
+      "x": -168.0,
+      "y": 86.5,
+      "z": 91.3,
+      "biome": "Schwefelfelder",
+      "links": [
+        902,
+        904
+      ]
+    },
+    {
+      "id": 904,
+      "x": -167.9,
+      "y": 87.0,
+      "z": 88.3,
+      "biome": "Schwefelfelder",
+      "links": [
+        903,
+        905
+      ]
+    },
+    {
+      "id": 905,
+      "x": -165.6,
+      "y": 87.5,
+      "z": 85.0,
+      "biome": "Schwefelfelder",
+      "links": [
+        904,
+        906
+      ]
+    },
+    {
+      "id": 906,
+      "x": -164.1,
+      "y": 88.0,
+      "z": 82.2,
+      "biome": "Schwefelfelder",
+      "links": [
+        905,
+        907
+      ]
+    },
+    {
+      "id": 907,
+      "x": -162.6,
+      "y": 88.0,
+      "z": 79.2,
+      "biome": "Schwefelfelder",
+      "links": [
+        906,
+        908,
+        939,
+        940
+      ]
+    },
+    {
+      "id": 908,
+      "x": -161.2,
+      "y": 88.0,
+      "z": 76.1,
+      "biome": "Schwefelfelder",
+      "links": [
+        907,
+        909
+      ]
+    },
+    {
+      "id": 909,
+      "x": -160.0,
+      "y": 88.0,
+      "z": 72.9,
+      "biome": "Schwefelfelder",
+      "links": [
+        908,
+        910
+      ]
+    },
+    {
+      "id": 910,
+      "x": -158.6,
+      "y": 89.0,
+      "z": 69.8,
+      "biome": "Schwefelfelder",
+      "links": [
+        909,
+        911
+      ]
+    },
+    {
+      "id": 911,
+      "x": -157.0,
+      "y": 89.0,
+      "z": 66.8,
+      "biome": "Schwefelfelder",
+      "links": [
+        910,
+        912
+      ]
+    },
+    {
+      "id": 912,
+      "x": -155.4,
+      "y": 89.0,
+      "z": 63.9,
+      "biome": "Schwefelfelder",
+      "links": [
+        911,
+        913
+      ]
+    },
+    {
+      "id": 913,
+      "x": -153.8,
+      "y": 90.0,
+      "z": 60.9,
+      "biome": "Schwefelfelder",
+      "links": [
+        912,
+        914
+      ]
+    },
+    {
+      "id": 914,
+      "x": -152.6,
+      "y": 90.0,
+      "z": 58.1,
+      "biome": "Schwefelfelder",
+      "links": [
+        913,
+        915
+      ]
+    },
+    {
+      "id": 915,
+      "x": -152.7,
+      "y": 90.0,
+      "z": 54.9,
+      "biome": "Schwefelfelder",
+      "links": [
+        914,
+        916
+      ]
+    },
+    {
+      "id": 916,
+      "x": -151.7,
+      "y": 90.0,
+      "z": 52.1,
+      "biome": "Schwefelfelder",
+      "links": [
+        915,
+        917
+      ]
+    },
+    {
+      "id": 917,
+      "x": -154.3,
+      "y": 90.0,
+      "z": 44.2,
+      "biome": "Schwefelfelder",
+      "links": [
+        916,
+        918
+      ]
+    },
+    {
+      "id": 918,
+      "x": -157.4,
+      "y": 90.0,
+      "z": 43.3,
+      "biome": "Schwefelfelder",
+      "links": [
+        917,
+        919
+      ]
+    },
+    {
+      "id": 919,
+      "x": -160.6,
+      "y": 90.0,
+      "z": 43.6,
+      "biome": "Schwefelfelder",
+      "links": [
+        918,
+        920
+      ]
+    },
+    {
+      "id": 920,
+      "x": -164.0,
+      "y": 90.5,
+      "z": 43.8,
+      "biome": "Schwefelfelder",
+      "links": [
+        919,
+        921
+      ]
+    },
+    {
+      "id": 921,
+      "x": -167.4,
+      "y": 91.0,
+      "z": 43.9,
+      "biome": "Schwefelfelder",
+      "links": [
+        920,
+        922
+      ]
+    },
+    {
+      "id": 922,
+      "x": -170.5,
+      "y": 91.0,
+      "z": 43.8,
+      "biome": "Schwefelfelder",
+      "links": [
+        921,
+        923
+      ]
+    },
+    {
+      "id": 923,
+      "x": -174.3,
+      "y": 90.0,
+      "z": 43.6,
+      "biome": "Schwefelfelder",
+      "links": [
+        922,
+        924
+      ]
+    },
+    {
+      "id": 924,
+      "x": -177.5,
+      "y": 90.0,
+      "z": 43.4,
+      "biome": "Schwefelfelder",
+      "links": [
+        923,
+        925
+      ]
+    },
+    {
+      "id": 925,
+      "x": -181.3,
+      "y": 89.0,
+      "z": 42.9,
+      "biome": "Schwefelfelder",
+      "links": [
+        924,
+        926
+      ]
+    },
+    {
+      "id": 926,
+      "x": -181.9,
+      "y": 89.0,
+      "z": 46.1,
+      "biome": "Schwefelfelder",
+      "links": [
+        925,
+        927
+      ]
+    },
+    {
+      "id": 927,
+      "x": -182.8,
+      "y": 90.0,
+      "z": 49.0,
+      "biome": "Schwefelfelder",
+      "links": [
+        926,
+        928
+      ]
+    },
+    {
+      "id": 928,
+      "x": -184.7,
+      "y": 90.0,
+      "z": 52.2,
+      "biome": "Schwefelfelder",
+      "links": [
+        927,
+        929
+      ]
+    },
+    {
+      "id": 929,
+      "x": -186.1,
+      "y": 89.0,
+      "z": 57.0,
+      "biome": "Schwefelfelder",
+      "links": [
+        928,
+        930
+      ]
+    },
+    {
+      "id": 930,
+      "x": -186.4,
+      "y": 89.0,
+      "z": 60.2,
+      "biome": "Schwefelfelder",
+      "links": [
+        929,
+        931
+      ]
+    },
+    {
+      "id": 931,
+      "x": -186.3,
+      "y": 89.0,
+      "z": 63.7,
+      "biome": "Schwefelfelder",
+      "links": [
+        930,
+        932
+      ]
+    },
+    {
+      "id": 932,
+      "x": -185.9,
+      "y": 89.5,
+      "z": 66.9,
+      "biome": "Schwefelfelder",
+      "links": [
+        931,
+        933
+      ]
+    },
+    {
+      "id": 933,
+      "x": -185.3,
+      "y": 89.5,
+      "z": 69.9,
+      "biome": "Schwefelfelder",
+      "links": [
+        932,
+        934
+      ]
+    },
+    {
+      "id": 934,
+      "x": -182.7,
+      "y": 89.5,
+      "z": 72.5,
+      "biome": "Schwefelfelder",
+      "links": [
+        933,
+        935
+      ]
+    },
+    {
+      "id": 935,
+      "x": -180.4,
+      "y": 89.0,
+      "z": 74.4,
+      "biome": "Schwefelfelder",
+      "links": [
+        934,
+        936
+      ]
+    },
+    {
+      "id": 936,
+      "x": -177.2,
+      "y": 89.0,
+      "z": 75.6,
+      "biome": "Schwefelfelder",
+      "links": [
+        935,
+        937
+      ]
+    },
+    {
+      "id": 937,
+      "x": -174.0,
+      "y": 89.0,
+      "z": 76.5,
+      "biome": "Schwefelfelder",
+      "links": [
+        936,
+        938
+      ]
+    },
+    {
+      "id": 938,
+      "x": -170.6,
+      "y": 89.0,
+      "z": 77.3,
+      "biome": "Schwefelfelder",
+      "links": [
+        937,
+        939
+      ]
+    },
+    {
+      "id": 939,
+      "x": -167.7,
+      "y": 88.5,
+      "z": 78.0,
+      "biome": "Schwefelfelder",
+      "links": [
+        907,
+        938
+      ]
+    },
+    {
+      "id": 940,
+      "x": -164.5,
+      "y": 88.0,
+      "z": 76.1,
+      "biome": "Schwefelfelder",
+      "links": [
+        907,
+        941
+      ]
+    },
+    {
+      "id": 941,
+      "x": -165.9,
+      "y": 89.0,
+      "z": 73.1,
+      "biome": "Schwefelfelder",
+      "links": [
+        940,
+        942
+      ]
+    },
+    {
+      "id": 942,
+      "x": -167.2,
+      "y": 89.0,
+      "z": 69.9,
+      "biome": "Schwefelfelder",
+      "links": [
+        941
+      ]
     }
   ],
   "lakeRegions": [
@@ -10246,6 +10743,31 @@
           -236.3,
           112.0,
           236.2
+        ]
+      ]
+    },
+    {
+      "lake": "Schwefeldampfsee",
+      "corners": [
+        [
+          -182.4,
+          89.5,
+          69.3
+        ],
+        [
+          -162.5,
+          89.0,
+          68.8
+        ],
+        [
+          -162.3,
+          90.0,
+          53.4
+        ],
+        [
+          -180.8,
+          89.0,
+          58.2
         ]
       ]
     }
