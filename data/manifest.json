@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "modVersion": "1.9.2-beta.240",
+  "modVersion": "1.9.2-beta.243",
   "files": {
     "neciitems.json": {
       "sha256": "a78dc103eba976afd0b77edc719811a9f17c1356cd59b5d07d71132375804092",
@@ -59,8 +59,8 @@
       "size": 16509
     },
     "aincraft_floors.json": {
-      "sha256": "6ddeae352c4b53b05aa0ba35d3704efa2461ac0c363defbb34d9d7af6c4822ae",
-      "size": 301595
+      "sha256": "09f51519ce55d89cfa35c478338cf5c912b411cce321d3b5fc6f9853f6e09b6d",
+      "size": 301647
     },
     "sword_rotation.json": {
       "sha256": "a8f75856aee3f13a1069b5a107f9e791d1537593606e618dc3985d7430d03a7a",
@@ -115,8 +115,8 @@
       "size": 6988
     },
     "translations/de_de/debug.json": {
-      "sha256": "1368d567510b132a85e096618b11ab63da6eb57d2142474e1792cb208534043d",
-      "size": 15456
+      "sha256": "7d395524964cf872caa0e2277cf3dfefeacf56ff44ddb4c1b3715f9a14e246e6",
+      "size": 15642
     },
     "translations/de_de/essences.json": {
       "sha256": "388ba844cc4f3f66da43d6b2310e8a97f1d5081e6213e7a56845839b1dc4313a",
@@ -211,8 +211,8 @@
       "size": 6452
     },
     "translations/en_us/debug.json": {
-      "sha256": "f01b6c7ce74a311352624d09447bd10795cc938694aaca34e1cedc9b27474d33",
-      "size": 14860
+      "sha256": "7a7b940bf8dba86e5084cb223f8d91c39b43dd7bbe9e2ceeddb3510bd65010da",
+      "size": 15040
     },
     "translations/en_us/essences.json": {
       "sha256": "e8ff7f2ea96c5842d14baab657b7bf955acb8ae6b37971fd67712d395b7ae5d2",
