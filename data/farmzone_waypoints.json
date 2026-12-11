@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "nextId": 943,
+  "nextId": 944,
   "points": [
     {
       "id": 3,
@@ -10301,7 +10301,19 @@
       "z": 69.9,
       "biome": "Schwefelfelder",
       "links": [
-        941
+        941,
+        943
+      ]
+    },
+    {
+      "id": 943,
+      "x": -168.6,
+      "y": 90.0,
+      "z": 67.3,
+      "biome": "Schwefelfelder",
+      "lake": "Schwefeldampfsee",
+      "links": [
+        942
       ]
     }
   ],
