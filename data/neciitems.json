@@ -63045,7 +63045,6 @@
         "legendary",
         "aspekt",
         "halskette",
-        "coin_kit_5",
         "ressource_kit_7"
       ],
       "forgingCondition": "Sternengeschmiedet"
@@ -63105,7 +63104,8 @@
         "rüstung",
         "legendary",
         "aspekt",
-        "halskette"
+        "halskette",
+        "coin_kit_5"
       ],
       "forgingCondition": "Blitzgeschmiedet"
     },

@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "modVersion": "1.9.2-beta.243",
+  "modVersion": "1.9.2-beta.244",
   "files": {
     "neciitems.json": {
-      "sha256": "a78dc103eba976afd0b77edc719811a9f17c1356cd59b5d07d71132375804092",
+      "sha256": "c53a4d5975dc8d2818ad55cb840b73a4c85ffa582175d682423dac6fb2417990",
       "size": 3616483
     },
     "Essence.json": {
